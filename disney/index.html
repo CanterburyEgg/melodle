@@ -262,6 +262,7 @@ h1.home { cursor: pointer; }
 .seg2 .thumb { position: absolute; top: 4px; bottom: 4px; left: 4px; border-radius: 999px; background: linear-gradient(180deg, #f8dc95, var(--gold-deep)); transition: transform 0.35s cubic-bezier(.2,.8,.2,1), width 0.35s; }
 .settings .done { display: flex; margin: 6px auto 0; padding: 10px 34px; }
 .row.unplayed { opacity: 0.4; }
+.play *, .pbtn * { pointer-events: none; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .spinner { width: 22px; height: 22px; border-radius: 50%; border: 2.5px solid rgba(255,255,255,0.22); border-top-color: var(--gold); animation: spin 0.8s linear infinite; position: relative; z-index: 1; }
 .pbtn .spinner { width: 13px; height: 13px; border-width: 2px; }
@@ -749,7 +750,7 @@ h1.home { cursor: pointer; }
 	clip.addEventListener("play", () => { if (settings.playback === "clips") { isPaused = false; paintPlayer(); } });
 	clip.addEventListener("playing", () => { if (settings.playback === "clips") { loading = false; paintPlayer(); } });
 	clip.addEventListener("waiting", () => { if (settings.playback === "clips" && nowId) { loading = true; paintPlayer(); } });
-	clip.addEventListener("pause", () => { if (settings.playback === "clips") { isPaused = true; paintPlayer(); } });
+	clip.addEventListener("pause", () => { if (settings.playback === "clips") { isPaused = true; loading = false; paintPlayer(); } });
 	clip.addEventListener("ended", () => { if (settings.playback === "clips") { isPaused = true; lastPos = 0; paintPlayer(); } });
 	window.onSpotifyIframeApiReady = (IFrameAPI) => {
 		IFrameAPI.createController($("embed"), { width: 300, height: 80 }, (c) => {
@@ -776,7 +777,12 @@ h1.home { cursor: pointer; }
 		const s = SONGS[si];
 		if (settings.playback === "clips") {
 			if (!s.preview) { toast("No clip for this one. Try full songs in Settings"); return; }
-			if (nowId === s.id) { if (clip.paused) clip.play().catch(() => {}); else clip.pause(); return; }
+			if (nowId === s.id) {
+				if (clip.paused) { loading = clip.readyState < 3; clip.play().catch(() => {}); }
+				else { clip.pause(); isPaused = true; loading = false; }
+				paintPlayer();
+				return;
+			}
 			nowId = s.id; isPaused = true; lastPos = 0; lastDur = 30000; loading = true;
 			clip.src = s.preview;
 			clip.play().catch(() => {});
@@ -809,25 +815,37 @@ h1.home { cursor: pointer; }
 	}
 	const SMALL_PLAY = '<svg viewBox="0 0 24 24"><polygon points="7,4 20,12 7,20"/></svg>';
 	const SMALL_PAUSE = '<svg viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>';
+	function setIcon(btn, key, big) {
+		if (btn.dataset.icon === key) return;
+		btn.dataset.icon = key;
+		const icon = key === "load" ? '<span class="spinner"></span>' : key === "pause" ? (big ? ICON_PAUSE : SMALL_PAUSE) : (big ? ICON_PLAY : SMALL_PLAY);
+		if (big) {
+			const ring = btn.querySelector(".ring");
+			btn.innerHTML = icon;
+			btn.appendChild(ring || document.createRange().createContextualFragment(RING));
+		} else {
+			btn.innerHTML = icon;
+		}
+	}
 	function paintPlayer() {
 		const frac = lastDur ? Math.min(lastPos / lastDur, 1) : 0;
 		document.querySelectorAll(".card.scard").forEach((card) => {
 			const on = card.dataset.sid === nowId;
 			const btn = card.querySelector(".play");
 			card.classList.toggle("playing", on);
-			btn.innerHTML = (on && loading ? '<span class="spinner"></span>' : on && !isPaused ? ICON_PAUSE : ICON_PLAY) + RING;
+			setIcon(btn, on && loading ? "load" : on && !isPaused ? "pause" : "play", true);
 			btn.querySelector(".fg").style.strokeDashoffset = String(CIRC * (1 - (on ? frac : 0)));
 			card.querySelector(".scrub-fill").style.width = (on ? frac : 0) * 100 + "%";
 		});
 		document.querySelectorAll(".tile").forEach((t) => {
 			const on = t.dataset.sid === nowId;
 			t.classList.toggle("on", on);
-			t.querySelector(".pbtn").innerHTML = on && loading ? '<span class="spinner"></span>' : on && !isPaused ? SMALL_PAUSE : SMALL_PLAY;
+			setIcon(t.querySelector(".pbtn"), on && loading ? "load" : on && !isPaused ? "pause" : "play", false);
 		});
 		document.querySelectorAll(".trk").forEach((t) => {
 			const on = t.dataset.sid === nowId;
 			t.classList.toggle("on", on);
-			t.querySelector(".pbtn").innerHTML = on && loading ? '<span class="spinner"></span>' : on && !isPaused ? SMALL_PAUSE : SMALL_PLAY;
+			setIcon(t.querySelector(".pbtn"), on && loading ? "load" : on && !isPaused ? "pause" : "play", false);
 			t.querySelector(".lp i").style.width = (on ? frac : 0) * 100 + "%";
 		});
 	}

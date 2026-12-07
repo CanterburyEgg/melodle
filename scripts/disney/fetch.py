@@ -43,6 +43,11 @@ ALLOW = {
  "moana2": r"Auli'i Cravalho|Dwayne Johnson|Awhimai Fraser|Olivia Foa|Opetaia Foa|Te Vaka|Hual[aā]lai|Rose Matafeo|David Fane|Rachel House|Khaleesi Lambert|Villagers",
  "mufasa": r"Aaron Pierre|Kelvin Harrison|Tiffany Boone|Mads Mikkelsen|Folake|Braelyn Rankins|Theo Somolu|Anika Noni Rose|Keith David|Lebo M|Thandiwe|Preston Nyman|Joanna Jones|Blue Ivy|Seth Rogen|Billy Eichner|John Kani",
  "enchanted": r"Amy Adams|James Marsden|Jon McLaughlin|Carrie Underwood",
+ "dalmatians": r"Bill Lee|Cruella",
+ "peterpan": r"Jud Conlon|Bobby Driscoll|Kathryn Beaumont|Paul Collins|Tommy Luske|Peter Pan Chorus|Disney Studio Chorus",
+ "aristocats": r"Scatman Crothers|Phil Harris|Thurl Ravenscroft|Liz English|Robie Lester",
+ "dumbo": r"Betty Noyes|Disney Studio Chorus",
+ "sleepingbeauty": r"Mary Costa|Bill Shirley|Chorus - Sleeping Beauty|Sleeping Beauty Chorus",
 }
 
 EXTRA_ALIASES = {

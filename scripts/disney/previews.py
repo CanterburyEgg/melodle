@@ -10,7 +10,7 @@ out_path = df.CACHE / "previews.json"
 out = json.load(open(out_path)) if out_path.exists() else {}
 for m in d["movies"]:
     for s in m["songs"]:
-        if s["cut"] or out.get(s["id"]):
+        if (s["cut"] and not s.get("songMode")) or out.get(s["id"]):
             continue
         emb = df.fetch_embed(s["id"])
         out[s["id"]] = emb.get("preview", "")

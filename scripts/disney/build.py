@@ -21,6 +21,18 @@ ADD = {
         "pop": 48, "artists": "Tigger, Jim Cummings", "album": "Disney's Greatest Vol. 3", "album_date": "2002",
         "picture": "https://i.scdn.co/image/ab67616d00001e02ea64ccdfa35a32dddeaec8fc", "soundtrack": False, "popish": False},
 }
+ADD[("sleepingbeauty", "Once Upon a Dream")] = {
+    "id": "2urMIG2y7CsnH206CxykV0", "name": "Once Upon a Dream - From \"Sleeping Beauty\" / Soundtrack Version",
+    "pop": 55, "artists": "Mary Costa, Bill Shirley, Chorus - Sleeping Beauty", "album": "Disney's Greatest Volume 1", "album_date": "2001",
+    "picture": "https://i.scdn.co/image/ab67616d00001e029a1b229fe1a132abf9599362", "soundtrack": False, "popish": False}
+COVER_SONG_ONLY = {"sleepingbeauty": "https://i.scdn.co/image/ab67616d0000b2739a1b229fe1a132abf9599362"}
+
+# Songs that miss the per-soundtrack cutoff but are too iconic to leave out of the SONGS-only bracket
+SONG_MODE_EXTRA = {
+    ("frozen", "In Summer"), ("tarzan", "Trashin' the Camp"), ("hercules", "A Star Is Born"),
+    ("nightmare", "Making Christmas"), ("pocahontas", "Savages"), ("pocahontas", "Mine, Mine, Mine"),
+    ("mermaid", "Les Poissons"), ("poppins", "Let's Go Fly a Kite"),
+}
 for (mid, title), m in ADD.items():
     for s in raw[mid]["songs"]:
         if s["title"] == title and not s.get("matches"):
@@ -84,8 +96,13 @@ _pv_path = CACHE / "previews.json"
 PREVIEWS = json.load(open(_pv_path)) if _pv_path.exists() else {}
 playlist, check = [], []
 total_keep = 0
+SONGS_ONLY = getattr(_df, "SONGS_ONLY", set())
+extra_lines = []
 for mid, m in sorted(raw.items(), key=lambda kv: kv[1]["year"]):
+    songs_only = mid in SONGS_ONLY
     songs = [s for s in m["songs"] if s.get("matches")]
+    if not songs:
+        continue
     songs.sort(key=lambda s: -s["pop"])
     top = songs[:TOPK]
     ref = sum(s["pop"] for s in top) / len(top)
@@ -93,22 +110,30 @@ for mid, m in sorted(raw.items(), key=lambda kv: kv[1]["year"]):
     out = []
     for s in songs:
         rep = pick_rep(s)
-        keep = s["pop"] >= bar
+        keep = s["pop"] >= bar and not songs_only
+        song_mode = songs_only or (mid, s["title"]) in SONG_MODE_EXTRA
         out.append({
             "id": rep["id"], "title": s["title"], "pop": s["pop"], "artists": rep["artists"],
             "picture": rep["picture"], "uri": f"spotify:track:{rep['id']}", "preview": PREVIEWS.get(rep["id"], ""), "cut": not keep,
+            **({"songMode": True} if song_mode and not keep else {}),
         })
+        if song_mode and not keep:
+            extra_lines.append((f"https://open.spotify.com/track/{rep['id']}", f"{m['title']:34} | {s['pop']:3d} | {s['title'][:40]:40} -> {rep['name'][:50]} | {rep['artists'][:40]} | {rep['album'][:40]}  [songs-only]"))
         if keep:
             total_keep += 1
             playlist.append(f"https://open.spotify.com/track/{rep['id']}")
             check.append(f"{m['title']:34} | {s['pop']:3d} | {s['title'][:40]:40} -> {rep['name'][:50]} | {rep['artists'][:40]} | {rep['album'][:40]}")
     missing = [s["title"] for s in m["songs"] if not s.get("matches")]
-    movies.append({"id": mid, "title": m["title"], "year": m["year"], "cover": pick_cover(mid, m), "bar": round(bar, 1), "songs": out, "unavailable": missing})
+    cover = COVER_SONG_ONLY.get(mid) or pick_cover(mid, m)
+    movies.append({"id": mid, "title": m["title"], "year": m["year"], "cover": cover, "bar": round(bar, 1), "songs": out, "unavailable": missing,
+                   **({"songsOnly": True} if songs_only else {})})
     print(f"{m['title'][:30]:30} bar {bar:5.1f}  keep {sum(not x['cut'] for x in out)}  cut {sum(x['cut'] for x in out)}" + (f"  (not on Spotify: {', '.join(missing)})" if missing else ""))
 
 (REPO / "disney").mkdir(exist_ok=True)
 (REPO / "disney" / "songbook.json").write_text(json.dumps({"rule": f"keep if pop >= avg(top {TOPK}) - {D} and >= {FLOOR}", "movies": movies}, indent=1, ensure_ascii=False))
+playlist += [u for u, _ in extra_lines]
+check += [c for _, c in extra_lines]
 (REPO / "playlists").mkdir(exist_ok=True)
 (REPO / "playlists" / "disney.txt").write_text("\n".join(playlist) + "\n")
 (REPO / "playlists" / "disney_check.txt").write_text("\n".join(check) + "\n")
-print("kept", total_keep, "songs across", len(movies), "movies")
+print("kept", total_keep, "soundtrack songs across", sum(1 for m in movies if not m.get("songsOnly")), "movies, plus", len(extra_lines), "songs-only extras")

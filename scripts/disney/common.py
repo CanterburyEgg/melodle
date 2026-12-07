@@ -105,7 +105,20 @@ MOVIES = [
    "Milele", "I Always Wanted a Brother", "Bye Bye", "Tell Me It's You", "We Go Together", "Brother Betrayed", "Ngomso"]),
  ("enchanted", "Enchanted", 2007, "Enchanted", r"^enchanted( |$)", r"wilds", [], [
    "True Love's Kiss", "Happy Working Song", "That's How You Know", "So Close", "Ever Ever After"]),
+ # ---- song-mode-only extras: one iconic song from movies outside the 32 soundtracks ----
+ ("dalmatians", "101 Dalmatians", 1961, "101 Dalmatians", r"101 dalmatians|one hundred and one dalmatians", r"102|ii|series|patch", [(1995, 1997), (2020, 2022)], [
+   "Cruella De Vil"]),
+ ("peterpan", "Peter Pan", 1953, "Peter Pan", r"^peter pan", r"wendy|return to never|hook", [(2022, 2024)], [
+   ("You Can Fly! You Can Fly! You Can Fly!", ["you can fly you can fly you can fly", "you can fly"], [])]),
+ ("aristocats", "The Aristocats", 1970, "Aristocats", r"aristocats", r"", [], [
+   ("Ev'rybody Wants to Be a Cat", ["everybody wants to be a cat", "evrybody wants to be a cat"], [])]),
+ ("dumbo", "Dumbo", 1941, "Dumbo", r"^dumbo", r"", [(2018, 2020)], [
+   "Baby Mine"]),
+ ("sleepingbeauty", "Sleeping Beauty", 1959, "Sleeping Beauty", r"^sleeping beauty", r"", [(2013, 2015)], [
+   "Once Upon a Dream"]),
 ]
+# Movies that only contribute songs to the songs-only bracket (not ranked as soundtracks)
+SONGS_ONLY = {"dalmatians", "peterpan", "aristocats", "dumbo", "sleepingbeauty"}
 
 GLOBAL_ALBUM_BAD = re.compile(
     r"karaoke|sing ?-?along|singalong|lullab|piano|instrumental|storyteller|read ?-?along|story|music box|jazz|lo ?-?fi|"

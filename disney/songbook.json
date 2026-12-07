@@ -142,6 +142,28 @@
    "unavailable": []
   },
   {
+   "id": "dumbo",
+   "title": "Dumbo",
+   "year": 1941,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b8da3d8b51445338273aba7a",
+   "bar": 50.0,
+   "songs": [
+    {
+     "id": "5LLc5PMYsumWanLvgr7DCB",
+     "title": "Baby Mine",
+     "pop": 60,
+     "artists": "Betty Noyes",
+     "picture": "https://i.scdn.co/image/ab67616d00001e023e46526ad3a56f7993638ce5",
+     "uri": "spotify:track:5LLc5PMYsumWanLvgr7DCB",
+     "preview": "https://p.scdn.co/mp3-preview/999c7ef5ca431c24ec912cb6d942bacf905fb4b5",
+     "cut": true,
+     "songMode": true
+    }
+   ],
+   "unavailable": [],
+   "songsOnly": true
+  },
+  {
    "id": "cinderella",
    "title": "Cinderella",
    "year": 1950,
@@ -322,6 +344,28 @@
    "unavailable": []
   },
   {
+   "id": "peterpan",
+   "title": "Peter Pan",
+   "year": 1953,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273997a7ef0aac534d72a43c48d",
+   "bar": 40,
+   "songs": [
+    {
+     "id": "1HTqoEMp8bRSfPDM7c5xIm",
+     "title": "You Can Fly! You Can Fly! You Can Fly!",
+     "pop": 49,
+     "artists": "Bobby Driscoll, Kathryn Beaumont, Paul Collins, Tommy Luske, The Jud Conlon Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02997a7ef0aac534d72a43c48d",
+     "uri": "spotify:track:1HTqoEMp8bRSfPDM7c5xIm",
+     "preview": "https://p.scdn.co/mp3-preview/a508a2a4116b2569d4275c5f2d0b8d7b490a85dd",
+     "cut": true,
+     "songMode": true
+    }
+   ],
+   "unavailable": [],
+   "songsOnly": true
+  },
+  {
    "id": "lady",
    "title": "Lady and the Tramp",
    "year": 1955,
@@ -370,6 +414,50 @@
     }
    ],
    "unavailable": []
+  },
+  {
+   "id": "sleepingbeauty",
+   "title": "Sleeping Beauty",
+   "year": 1959,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739a1b229fe1a132abf9599362",
+   "bar": 45.0,
+   "songs": [
+    {
+     "id": "2urMIG2y7CsnH206CxykV0",
+     "title": "Once Upon a Dream",
+     "pop": 55,
+     "artists": "Mary Costa, Bill Shirley, Chorus - Sleeping Beauty",
+     "picture": "https://i.scdn.co/image/ab67616d00001e029a1b229fe1a132abf9599362",
+     "uri": "spotify:track:2urMIG2y7CsnH206CxykV0",
+     "preview": "https://p.scdn.co/mp3-preview/94df407e4201ec6069bf3c3baef1f735082dadcc",
+     "cut": true,
+     "songMode": true
+    }
+   ],
+   "unavailable": [],
+   "songsOnly": true
+  },
+  {
+   "id": "dalmatians",
+   "title": "101 Dalmatians",
+   "year": 1961,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739734b880ec5742822e49db80",
+   "bar": 41.0,
+   "songs": [
+    {
+     "id": "2tkIIkF3CPqsmYhsncNEGN",
+     "title": "Cruella De Vil",
+     "pop": 51,
+     "artists": "Bill Lee",
+     "picture": "https://i.scdn.co/image/ab67616d00001e029734b880ec5742822e49db80",
+     "uri": "spotify:track:2tkIIkF3CPqsmYhsncNEGN",
+     "preview": "https://p.scdn.co/mp3-preview/9fe4da58c179f00f77a72a97a4be340839aed2e0",
+     "cut": true,
+     "songMode": true
+    }
+   ],
+   "unavailable": [],
+   "songsOnly": true
   },
   {
    "id": "poppins",
@@ -435,8 +523,9 @@
      "artists": "David Tomlinson, Dick Van Dyke, The Londoners",
      "picture": "https://i.scdn.co/image/ab67616d00001e02611b2c88997324926c0d2c96",
      "uri": "spotify:track:3BHxMGVE3tN2dZsVU1l487",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/ee242fadf7aa35b8abda3cfde29d34ffa35c63f3",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "4NhmfqgObMlOjVLQ383v79",
@@ -580,6 +669,28 @@
     }
    ],
    "unavailable": []
+  },
+  {
+   "id": "aristocats",
+   "title": "The Aristocats",
+   "year": 1970,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27321f2aeda4a34db1130e365d0",
+   "bar": 46.0,
+   "songs": [
+    {
+     "id": "2dAOKHKapOngJv8sMI8GGZ",
+     "title": "Ev'rybody Wants to Be a Cat",
+     "pop": 56,
+     "artists": "Scatman Crothers, Phil Harris, Thurl Ravenscroft, Liz English",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0221f2aeda4a34db1130e365d0",
+     "uri": "spotify:track:2dAOKHKapOngJv8sMI8GGZ",
+     "preview": "https://p.scdn.co/mp3-preview/c4910e89b507a1da7f383760a3deb0e6870bb08b",
+     "cut": true,
+     "songMode": true
+    }
+   ],
+   "unavailable": [],
+   "songsOnly": true
   },
   {
    "id": "robinhood",
@@ -734,8 +845,9 @@
      "artists": "Rene Auberjonois, Disney",
      "picture": "https://i.scdn.co/image/ab67616d00001e0296cb978bc45a49ad47e1a288",
      "uri": "spotify:track:0rw4aimRycOG0IrUAitxWk",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/8bf9866ca2b1e69fa0208f791503ff0713c89555",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "1l8u27rMG73xi00ssZ9Ksv",
@@ -984,8 +1096,9 @@
      "artists": "The Citizens of Halloween, Danny Elfman",
      "picture": "https://i.scdn.co/image/ab67616d00001e02ff2684642c23615f628260ba",
      "uri": "spotify:track:6E5SW8hID03jCoUQG1BApL",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/c37afd7079415389d36e2cd01bf2fc9ad0b284a1",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "0Ywg5t3A8dbO1WgvPJDeWG",
@@ -1104,8 +1217,9 @@
      "artists": "David Ogden Stiers, Mel Gibson",
      "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
      "uri": "spotify:track:41uJggpcL0qwQasVkKV50y",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/b0fc7ff8a4b9ffcacd7e7f6004448fd0e1e34b0d",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "38v2hDgHiRf1HFLnE0Czht",
@@ -1124,8 +1238,9 @@
      "artists": "Chorus - Pocahontas, David Ogden Stiers, Jim Cummings",
      "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
      "uri": "spotify:track:2VnVfGZuVCQKm9xBTuWM7N",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/c548f27418954a53ecfce8f64910bc50ddf5c749",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "1XFcEgXgdWq04c8DPfOwjk",
@@ -1354,8 +1469,9 @@
      "artists": "Cheryl Freeman, LaChanze, Vaneese Thomas, Lillias White, Roz Ryan, Disney",
      "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
      "uri": "spotify:track:64Eug7tFE4KWJNQUE73BGe",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/0e4b7c9eb9922e9f196a7985ab3c6401d4e62a14",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "0Z06gAgsGv5hsLzvC06XMP",
@@ -1484,8 +1600,9 @@
      "artists": "Rosie O'Donnell, Phil Collins, Cast - Tarzan, Disney",
      "picture": "https://i.scdn.co/image/ab67616d00001e02ba44f1ff74c2c7c2da6e4c3f",
      "uri": "spotify:track:4qn3XK6IW2cKjWjSk37t6p",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/99916571eaebf6dda7eaec6387b07fa0a6525872",
+     "cut": true,
+     "songMode": true
     }
    ],
    "unavailable": []
@@ -1854,8 +1971,9 @@
      "artists": "Josh Gad, Disney",
      "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
      "uri": "spotify:track:7bG6SQBGZthPDG5QJL5Gf7",
-     "preview": "",
-     "cut": true
+     "preview": "https://p.scdn.co/mp3-preview/7a91c6780b7d7ad52c4f1fea98766b5eacf15c99",
+     "cut": true,
+     "songMode": true
     },
     {
      "id": "4C463MZrXGxq3t7A3wlGuV",

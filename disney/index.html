@@ -317,6 +317,8 @@ h1.home { cursor: pointer; }
 .tile.keep .check { background: var(--gold); border-color: var(--gold); }
 .tile.keep .check::after { content: ""; width: 10px; height: 5px; border-left: 2.5px solid #2a1d05; border-bottom: 2.5px solid #2a1d05; transform: rotate(-45deg) translate(1px, -1px); }
 .tile.on { border-color: rgba(243,207,122,0.6); }
+.tile .newtag { display: none; position: absolute; top: 9px; left: 9px; padding: 3px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2a1d05; background: var(--gold); box-shadow: 0 4px 12px rgba(0,0,0,0.35); }
+.tile.fresh .newtag { display: block; }
 .sl-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
 .sl-review { padding: 22px 24px; margin-bottom: 18px; text-align: center; }
 .sl-review h3 { margin: 0 0 6px; font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 26px; }
@@ -430,6 +432,7 @@ h1.home { cursor: pointer; }
 (function () {
 	"use strict";
 	const FALLOFF = 0.7;
+	const PAGE = 18;   // shortlist tiles per page
 	const CONFIDENCE = { quick: 0.75, standard: 0.9, thorough: 0.97 };
 	const BOOTSTRAPS = 24;
 	const FORMATS = {
@@ -461,7 +464,23 @@ h1.home { cursor: pointer; }
 	const CIRC = 2 * Math.PI * 29;
 	const $ = (id) => document.getElementById(id);
 
-	let MOVIES = [], SONGS = [], SONG_IDX = {};
+	let DATA = null, MOVIES = [], SONGS = [], SONG_IDX = {};
+	// Each format sees its own slice of the data: song mode also gets the songs-only extras.
+	function buildView(key) {
+		MOVIES = []; SONGS = []; SONG_IDX = {};
+		DATA.movies.forEach((m) => {
+			if (m.songsOnly && key !== "songs") return;
+			const entry = { id: m.id, title: m.title, year: m.year, cover: m.cover, songIdx: [] };
+			const mi = MOVIES.length;
+			m.songs.forEach((s) => {
+				if (s.cut && !(key === "songs" && s.songMode)) return;
+				SONG_IDX[s.id] = SONGS.length;
+				entry.songIdx.push(SONGS.length);
+				SONGS.push({ id: s.id, title: s.title, artists: s.artists, uri: s.uri, preview: s.preview || "", movie: mi });
+			});
+			if (entry.songIdx.length) MOVIES.push(entry);
+		});
+	}
 	let fmt = "soundtrack", F = FORMATS.soundtrack;
 	let UNITS = [], UNIT_IDX = {};
 	let state = null, pending = null, busy = false;
@@ -525,11 +544,29 @@ h1.home { cursor: pointer; }
 	function loadState() {
 		let saved = null;
 		try { saved = JSON.parse(localStorage.getItem(storeKey()) || "null"); } catch (e) {}
+		if (saved && F.modes[saved.mode] && saved.sig !== poolSig() && fmt === "songs") {
+			const old = saved.sig.split(",");
+			const oldSet = new Set(old);
+			if (old.every((id) => UNIT_IDX[id] !== undefined)) {
+				const added = UNITS.filter((id) => !oldSet.has(id));
+				const sl = saved.shortlist;
+				if (sl && added.length) {
+					const firstNewPage = Math.floor(sl.order.length / PAGE);
+					sl.order = sl.order.concat(shuffle(added.slice()));
+					sl.fresh = (sl.fresh || []).concat(added);
+					if (!sl.done && sl.page > firstNewPage) sl.page = firstNewPage;   // walk them through the new songs
+				}
+				saved.sig = poolSig();
+				try { localStorage.setItem(storeKey(), JSON.stringify(saved)); } catch (e) {}
+				return saved;
+			}
+		}
 		return saved && saved.sig === poolSig() && F.modes[saved.mode] ? saved : freshState(saved && saved.mode);
 	}
 	function setFormat(key) {
 		fmt = key;
 		F = FORMATS[key];
+		buildView(key);
 		UNITS = F.unit === "song" ? SONGS.map((s) => s.id) : MOVIES.map((m) => "m:" + m.id);
 		UNIT_IDX = {};
 		UNITS.forEach((id, u) => { UNIT_IDX[id] = u; });
@@ -858,7 +895,7 @@ h1.home { cursor: pointer; }
 		window.scrollTo({ top: 0, behavior: "smooth" });
 	}
 	function buildGallery() {
-		const covers = shuffle(MOVIES.map((m) => m.cover).filter(Boolean));
+		const covers = shuffle(DATA.movies.filter((m) => !m.songsOnly).map((m) => m.cover).filter(Boolean));
 		const half = Math.ceil(covers.length / 2);
 		[covers.slice(0, half), covers.slice(half)].forEach((list, k) => {
 			const html = list.map((u) => `<img src="${esc(u)}" alt="" loading="lazy">`).join("");
@@ -902,7 +939,6 @@ h1.home { cursor: pointer; }
 	}
 
 	/* ================= SHORTLIST ROUND (song mode) ================= */
-	const PAGE = 18;
 	function ensureShortlist() {
 		if (state.shortlist) return state.shortlist;
 		const r = rng(state.seed ^ 0x51ed);
@@ -919,8 +955,9 @@ h1.home { cursor: pointer; }
 	function tileHTML(id) {
 		const u = UNIT_IDX[id], s = SONGS[u], m = MOVIES[s.movie];
 		const keep = state.shortlist.keep.includes(id);
-		return `<div class="tile${keep ? " keep" : ""}" data-id="${esc(id)}" data-sid="${esc(s.id)}" data-si="${u}">
-			<div class="tart"><img src="${esc(m.cover)}" alt="" loading="lazy"><button class="pbtn" aria-label="Play">${SMALL_PLAY}</button><span class="check"></span></div>
+		const isNew = (state.shortlist.fresh || []).includes(id);
+		return `<div class="tile${keep ? " keep" : ""}${isNew ? " fresh" : ""}" data-id="${esc(id)}" data-sid="${esc(s.id)}" data-si="${u}">
+			<div class="tart"><img src="${esc(m.cover)}" alt="" loading="lazy"><button class="pbtn" aria-label="Play">${SMALL_PLAY}</button><span class="check"></span><span class="newtag">New</span></div>
 			<div class="tinfo"><b title="${esc(s.title)}">${esc(s.title)}</b><span title="${esc(m.title)}">${esc(m.title)}</span></div>
 		</div>`;
 	}
@@ -1351,17 +1388,7 @@ h1.home { cursor: pointer; }
 
 	/* ---------- boot ---------- */
 	fetch("./songbook.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
-		d.movies.forEach((m) => {
-			const mi = MOVIES.length;
-			const entry = { id: m.id, title: m.title, year: m.year, cover: m.cover, songIdx: [] };
-			m.songs.forEach((s) => {
-				if (s.cut) return;
-				SONG_IDX[s.id] = SONGS.length;
-				entry.songIdx.push(SONGS.length);
-				SONGS.push({ id: s.id, title: s.title, artists: s.artists, uri: s.uri, preview: s.preview || "", movie: mi });
-			});
-			MOVIES.push(entry);
-		});
+		DATA = d;
 		setFormat(formatKey());
 		buildGallery();
 		$("loading").style.display = "none";

@@ -1,0 +1,2464 @@
+{
+ "rule": "keep if pop >= avg(top 3) - 10 and >= 40",
+ "movies": [
+  {
+   "id": "snowwhite",
+   "title": "Snow White and the Seven Dwarfs",
+   "year": 1937,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396b984f89d2293ccc293eeef",
+   "bar": 45.7,
+   "songs": [
+    {
+     "id": "4OkD0WYpUTu8eJcDDVJERl",
+     "title": "Heigh-Ho",
+     "pop": 56,
+     "artists": "The Dwarf Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296b984f89d2293ccc293eeef",
+     "uri": "spotify:track:4OkD0WYpUTu8eJcDDVJERl",
+     "preview": "https://p.scdn.co/mp3-preview/abacae540cdc303028c8bbba121428e9c82006db",
+     "cut": false
+    },
+    {
+     "id": "0E2ARPr6Anq8l4dwsu8hbP",
+     "title": "Some Day My Prince Will Come",
+     "pop": 56,
+     "artists": "Adriana Caselotti",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296b984f89d2293ccc293eeef",
+     "uri": "spotify:track:0E2ARPr6Anq8l4dwsu8hbP",
+     "preview": "https://p.scdn.co/mp3-preview/50f750222621e0b69ad9ebf8a39595ed6a0bf034",
+     "cut": false
+    },
+    {
+     "id": "1ai54RVIzu7IKebNbPEwMv",
+     "title": "Whistle While You Work",
+     "pop": 55,
+     "artists": "Adriana Caselotti",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296b984f89d2293ccc293eeef",
+     "uri": "spotify:track:1ai54RVIzu7IKebNbPEwMv",
+     "preview": "https://p.scdn.co/mp3-preview/09a6d58a2eaa5384e33c591de35b2592f4d88d7a",
+     "cut": false
+    },
+    {
+     "id": "35yv66uP9q34KpJ4eix9E3",
+     "title": "I'm Wishing",
+     "pop": 48,
+     "artists": "Adriana Caselotti, Harry Stockwell",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296b984f89d2293ccc293eeef",
+     "uri": "spotify:track:35yv66uP9q34KpJ4eix9E3",
+     "preview": "https://p.scdn.co/mp3-preview/233485e8a66ec1015806943a1a2527d7bab0038f",
+     "cut": false
+    },
+    {
+     "id": "1hWTMtUEn7qArxteJubtZY",
+     "title": "The Silly Song",
+     "pop": 40,
+     "artists": "The Dwarf Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296b984f89d2293ccc293eeef",
+     "uri": "spotify:track:1hWTMtUEn7qArxteJubtZY",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "4LRibRmyTMBhQDafafo7TE",
+     "title": "With a Smile and a Song",
+     "pop": 38,
+     "artists": "Adriana Caselotti",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ec3db35ec62e97c9fc392a2a",
+     "uri": "spotify:track:4LRibRmyTMBhQDafafo7TE",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "1UYettb5mPpvGuymJ3q37x",
+     "title": "Bluddle-Uddle-Um-Dum",
+     "pop": 36,
+     "artists": "The Dwarf Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296b984f89d2293ccc293eeef",
+     "uri": "spotify:track:1UYettb5mPpvGuymJ3q37x",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "pinocchio",
+   "title": "Pinocchio",
+   "year": 1940,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27350f9a2e8f1102e1f5a76d369",
+   "bar": 40,
+   "songs": [
+    {
+     "id": "1WrPa4lrIddctGWAIYYfP9",
+     "title": "When You Wish Upon a Star",
+     "pop": 58,
+     "artists": "Cliff Edwards, Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0250f9a2e8f1102e1f5a76d369",
+     "uri": "spotify:track:1WrPa4lrIddctGWAIYYfP9",
+     "preview": "https://p.scdn.co/mp3-preview/0c44a160786aef2e6b233a7e148383c9f39e68fe",
+     "cut": false
+    },
+    {
+     "id": "7fjmYUeonVOEyr0lYOKvMy",
+     "title": "I've Got No Strings",
+     "pop": 44,
+     "artists": "Dickie Jones",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0250f9a2e8f1102e1f5a76d369",
+     "uri": "spotify:track:7fjmYUeonVOEyr0lYOKvMy",
+     "preview": "https://p.scdn.co/mp3-preview/36dfcd99743874fd4edad9aa75c60315c2118064",
+     "cut": false
+    },
+    {
+     "id": "1eM1TAhv39wg4LY7XmtqoL",
+     "title": "Hi-Diddle-Dee-Dee",
+     "pop": 41,
+     "artists": "Walter Catlett",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0250f9a2e8f1102e1f5a76d369",
+     "uri": "spotify:track:1eM1TAhv39wg4LY7XmtqoL",
+     "preview": "https://p.scdn.co/mp3-preview/e9cd70fdeb2f0da6d79d857729189ace4cbba500",
+     "cut": false
+    },
+    {
+     "id": "16Ekkvg5dxPVdDo5Ys30j8",
+     "title": "Give a Little Whistle",
+     "pop": 40,
+     "artists": "Cliff Edwards, Dickie Jones",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0250f9a2e8f1102e1f5a76d369",
+     "uri": "spotify:track:16Ekkvg5dxPVdDo5Ys30j8",
+     "preview": "https://p.scdn.co/mp3-preview/ce38e90e54d4caa90ebd7b6cefa0b0d46f10c111",
+     "cut": false
+    },
+    {
+     "id": "493UGZSQfCHTZR8XGh8eJd",
+     "title": "Little Wooden Head",
+     "pop": 34,
+     "artists": "Leigh Harline, Ned Washington",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0250f9a2e8f1102e1f5a76d369",
+     "uri": "spotify:track:493UGZSQfCHTZR8XGh8eJd",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "cinderella",
+   "title": "Cinderella",
+   "year": 1950,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273622025d6c7336995f075f076",
+   "bar": 48.0,
+   "songs": [
+    {
+     "id": "17GTH3Y785FxMmgLfBXwF9",
+     "title": "Bibbidi-Bobbidi-Boo",
+     "pop": 60,
+     "artists": "Verna Felton",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02af663304c5f85cd41972c902",
+     "uri": "spotify:track:17GTH3Y785FxMmgLfBXwF9",
+     "preview": "https://p.scdn.co/mp3-preview/ca76e60641a359139d3c035d48ebd1072d7aadb3",
+     "cut": false
+    },
+    {
+     "id": "1EwRMgWXS9U8Oet39tlYwY",
+     "title": "So This Is Love",
+     "pop": 59,
+     "artists": "Ilene Woods, Mike Douglas",
+     "picture": "https://i.scdn.co/image/ab67616d00001e022878f84e88216ad40f3cbebc",
+     "uri": "spotify:track:1EwRMgWXS9U8Oet39tlYwY",
+     "preview": "https://p.scdn.co/mp3-preview/ddf9d5c250f59e58c2feedcc0ce069b8b89eff52",
+     "cut": false
+    },
+    {
+     "id": "29rl6SHoPV7fnzn9U2QB34",
+     "title": "A Dream Is a Wish Your Heart Makes",
+     "pop": 55,
+     "artists": "Ilene Woods, Mice Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02622025d6c7336995f075f076",
+     "uri": "spotify:track:29rl6SHoPV7fnzn9U2QB34",
+     "preview": "https://p.scdn.co/mp3-preview/15a0608733569fe30d0817dfd97696549e8880d9",
+     "cut": false
+    },
+    {
+     "id": "5lnraXsmUMVytNBsxmCoUV",
+     "title": "Cinderella",
+     "pop": 47,
+     "artists": "Stephanie Stearns",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0245ac313a864335afe37a7a0a",
+     "uri": "spotify:track:5lnraXsmUMVytNBsxmCoUV",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "1LWGKZyhVvASfhB5e8uL0T",
+     "title": "The Work Song",
+     "pop": 44,
+     "artists": "Mice Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02622025d6c7336995f075f076",
+     "uri": "spotify:track:1LWGKZyhVvASfhB5e8uL0T",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "3juY6Hy2uRCs5R8EaRxfQZ",
+     "title": "Sing Sweet Nightingale",
+     "pop": 41,
+     "artists": "Rhoda Williams, Ilene Woods",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02622025d6c7336995f075f076",
+     "uri": "spotify:track:3juY6Hy2uRCs5R8EaRxfQZ",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "alice",
+   "title": "Alice in Wonderland",
+   "year": 1951,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27380ced3b322df7e764254d6e4",
+   "bar": 40,
+   "songs": [
+    {
+     "id": "4jadyA9N53rvVjy6KjKAgT",
+     "title": "In a World of My Own",
+     "pop": 45,
+     "artists": "Kathryn Beaumont",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:4jadyA9N53rvVjy6KjKAgT",
+     "preview": "https://p.scdn.co/mp3-preview/7233066683ee66366c5c8293181f4cc2d2a6285d",
+     "cut": false
+    },
+    {
+     "id": "0uDuqVAWCOYEH4qM3vWe1g",
+     "title": "The Unbirthday Song",
+     "pop": 43,
+     "artists": "Kathryn Beaumont, Edwynn, James Macdonald, Jerry Colonna",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:0uDuqVAWCOYEH4qM3vWe1g",
+     "preview": "https://p.scdn.co/mp3-preview/a27874324019b1b5365513717a941d06dc363d52",
+     "cut": false
+    },
+    {
+     "id": "047tBni5kKhs4Eqo38HZWa",
+     "title": "All in the Golden Afternoon",
+     "pop": 43,
+     "artists": "Kathryn Beaumont, Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e026dfc4eb5e205507d1a3e8774",
+     "uri": "spotify:track:047tBni5kKhs4Eqo38HZWa",
+     "preview": "https://p.scdn.co/mp3-preview/01a1c4cbdaf9ac07588d9cd94fb32901cdad8671",
+     "cut": false
+    },
+    {
+     "id": "04kx6QHqnBwpxC7kdRlCsn",
+     "title": "Alice in Wonderland",
+     "pop": 42,
+     "artists": "The Jud Conlon Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:04kx6QHqnBwpxC7kdRlCsn",
+     "preview": "https://p.scdn.co/mp3-preview/1150d43dc9d792f03b955111d39354a325a7009e",
+     "cut": false
+    },
+    {
+     "id": "16PvHcfDesVGunaBdhK0nn",
+     "title": "Painting the Roses Red",
+     "pop": 40,
+     "artists": "The Mellomen, Kathryn Beaumont",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:16PvHcfDesVGunaBdhK0nn",
+     "preview": "https://p.scdn.co/mp3-preview/f67caef473375e7b6691eb13509735880f5497ed",
+     "cut": false
+    },
+    {
+     "id": "7joekz6jMhNuj3EQhyKsm2",
+     "title": "I'm Late",
+     "pop": 37,
+     "artists": "Bill Thompson",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:7joekz6jMhNuj3EQhyKsm2",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "0JqYb8oElGJVV5HBjkhjPe",
+     "title": "Very Good Advice",
+     "pop": 36,
+     "artists": "Kathryn Beaumont",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:0JqYb8oElGJVV5HBjkhjPe",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "37joprjC1wH7VxMl05fCQy",
+     "title": "The Walrus and the Carpenter",
+     "pop": 34,
+     "artists": "J. Pat O'Malley",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:37joprjC1wH7VxMl05fCQy",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "4ckLBt0Q0ng1R6w978v6CU",
+     "title": "A-E-I-O-U",
+     "pop": 33,
+     "artists": "Richard Haydn",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:4ckLBt0Q0ng1R6w978v6CU",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "6kn3zatSazMEpLNMUWvMXs",
+     "title": "How Do You Do and Shake Hands",
+     "pop": 31,
+     "artists": "J. Pat O'Malley",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0280ced3b322df7e764254d6e4",
+     "uri": "spotify:track:6kn3zatSazMEpLNMUWvMXs",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "lady",
+   "title": "Lady and the Tramp",
+   "year": 1955,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273665bf13b041e2eff69492c01",
+   "bar": 40,
+   "songs": [
+    {
+     "id": "3Fou4O94pyR80OxdSj3pI8",
+     "title": "La La Lu",
+     "pop": 58,
+     "artists": "Peggy Lee",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02141f0746aec6611b2f51e8f8",
+     "uri": "spotify:track:3Fou4O94pyR80OxdSj3pI8",
+     "preview": "https://p.scdn.co/mp3-preview/b70756a6d8a7328b6461a51d1bb66928e5c98b67",
+     "cut": false
+    },
+    {
+     "id": "0YhEQcaLrrMSiDmNLvmgSs",
+     "title": "Bella Notte",
+     "pop": 49,
+     "artists": "George Givot, Bill Thompson, Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02141f0746aec6611b2f51e8f8",
+     "uri": "spotify:track:0YhEQcaLrrMSiDmNLvmgSs",
+     "preview": "https://p.scdn.co/mp3-preview/0dffd1b222ec36e64099b9244de79d5fd6251e5c",
+     "cut": false
+    },
+    {
+     "id": "5KtVv7pgLIgjKrAXK2Zehc",
+     "title": "He's a Tramp",
+     "pop": 40,
+     "artists": "Peggy Lee",
+     "picture": "https://i.scdn.co/image/ab67616d00001e026ce1c738f8335ec6643eadfd",
+     "uri": "spotify:track:5KtVv7pgLIgjKrAXK2Zehc",
+     "preview": "https://p.scdn.co/mp3-preview/187f1176fddd46c738ed9d3ccc65ce7f73c82228",
+     "cut": false
+    },
+    {
+     "id": "4gkyJAmyBDjC0DBBihvUEn",
+     "title": "What Is a Baby",
+     "pop": 38,
+     "artists": "Oliver Wallace, Peggy Lee",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02665bf13b041e2eff69492c01",
+     "uri": "spotify:track:4gkyJAmyBDjC0DBBihvUEn",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "poppins",
+   "title": "Mary Poppins",
+   "year": 1964,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273939eab32366a163998f95d1c",
+   "bar": 47.0,
+   "songs": [
+    {
+     "id": "29bQPrp6BT0w3kaXTqIo8A",
+     "title": "A Spoonful of Sugar",
+     "pop": 59,
+     "artists": "Julie Andrews",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02611b2c88997324926c0d2c96",
+     "uri": "spotify:track:29bQPrp6BT0w3kaXTqIo8A",
+     "preview": "https://p.scdn.co/mp3-preview/51fcaa97e528c81cd7ddecf012941ef2bd82e670",
+     "cut": false
+    },
+    {
+     "id": "7fImDWw5bcUhRbZ0w1ny4J",
+     "title": "Supercalifragilisticexpialidocious",
+     "pop": 58,
+     "artists": "Julie Andrews, Dick Van Dyke, The Pearlie Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:7fImDWw5bcUhRbZ0w1ny4J",
+     "preview": "https://p.scdn.co/mp3-preview/0885dfb89d509d0f4f532355cd46d44afcb86b03",
+     "cut": false
+    },
+    {
+     "id": "4p4TZNs0Z0HNQZayJnRUQ6",
+     "title": "Stay Awake",
+     "pop": 54,
+     "artists": "Julie Andrews",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:4p4TZNs0Z0HNQZayJnRUQ6",
+     "preview": "https://p.scdn.co/mp3-preview/931830aeccf72a5d6c096ef483d9604b2ce1e468",
+     "cut": false
+    },
+    {
+     "id": "0IKYsgkoaylTKGzrlfrpu7",
+     "title": "Chim Chim Cher-ee",
+     "pop": 48,
+     "artists": "Dick Van Dyke, Julie Andrews, Karen Dotrice, Matthew Garber",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:0IKYsgkoaylTKGzrlfrpu7",
+     "preview": "https://p.scdn.co/mp3-preview/b3d22267f01a7d3c0451e5ecd1052233441e2325",
+     "cut": false
+    },
+    {
+     "id": "0VePcdNpbzpbWVAIDmYRM5",
+     "title": "Feed the Birds",
+     "pop": 47,
+     "artists": "Julie Andrews, Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:0VePcdNpbzpbWVAIDmYRM5",
+     "preview": "https://p.scdn.co/mp3-preview/bea54f71a442844d3597ff85491fab107be40376",
+     "cut": false
+    },
+    {
+     "id": "3BHxMGVE3tN2dZsVU1l487",
+     "title": "Let's Go Fly a Kite",
+     "pop": 45,
+     "artists": "David Tomlinson, Dick Van Dyke, The Londoners",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02611b2c88997324926c0d2c96",
+     "uri": "spotify:track:3BHxMGVE3tN2dZsVU1l487",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "4NhmfqgObMlOjVLQ383v79",
+     "title": "Jolly Holiday",
+     "pop": 44,
+     "artists": "Dick Van Dyke, Julie Andrews",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:4NhmfqgObMlOjVLQ383v79",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "0ZCQhhTL2zzQNA81hxReWY",
+     "title": "Sister Suffragette",
+     "pop": 42,
+     "artists": "Glynis Johns",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:0ZCQhhTL2zzQNA81hxReWY",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "0aCbzCWEUtm3tJw0FxLsCj",
+     "title": "I Love to Laugh",
+     "pop": 42,
+     "artists": "Edwynn, Julie Andrews, Dick Van Dyke",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:0aCbzCWEUtm3tJw0FxLsCj",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "2yRI3BgrorpFpeaY8b3HMr",
+     "title": "Step in Time",
+     "pop": 42,
+     "artists": "Dick Van Dyke, The Chimney Sweep Chorus, The Cast of Mary Poppins",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:2yRI3BgrorpFpeaY8b3HMr",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "67fq3EiYImNxIf57FSkHOo",
+     "title": "The Life I Lead",
+     "pop": 41,
+     "artists": "David Tomlinson",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:67fq3EiYImNxIf57FSkHOo",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "1ZbzWO1MXU3MiWg3lWwAQG",
+     "title": "The Perfect Nanny",
+     "pop": 41,
+     "artists": "Karen Dotrice, Matthew Garber",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:1ZbzWO1MXU3MiWg3lWwAQG",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "5qsXeuOgNsBZ6vZRD2yAe6",
+     "title": "Fidelity Fiduciary Bank",
+     "pop": 38,
+     "artists": "Dick Van Dyke, David Tomlinson, The Bankers",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02939eab32366a163998f95d1c",
+     "uri": "spotify:track:5qsXeuOgNsBZ6vZRD2yAe6",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "junglebook",
+   "title": "The Jungle Book",
+   "year": 1967,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d897c1143b832479966b407d",
+   "bar": 50.3,
+   "songs": [
+    {
+     "id": "2EeVPGHq2I7fjeDfT6LEYX",
+     "title": "I Wan'na Be Like You",
+     "pop": 65,
+     "artists": "Louis Prima, Phil Harris, Bruce Reitherman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d897c1143b832479966b407d",
+     "uri": "spotify:track:2EeVPGHq2I7fjeDfT6LEYX",
+     "preview": "https://p.scdn.co/mp3-preview/0b3d3def3c89a98288432075a16b94cb430c27f1",
+     "cut": false
+    },
+    {
+     "id": "7h5crXBSY5SSpXRIlklv74",
+     "title": "The Bare Necessities",
+     "pop": 64,
+     "artists": "Phil Harris, Bruce Reitherman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d897c1143b832479966b407d",
+     "uri": "spotify:track:7h5crXBSY5SSpXRIlklv74",
+     "preview": "https://p.scdn.co/mp3-preview/493bd4332cf31ebb4970c8e00d99bc441321dac6",
+     "cut": false
+    },
+    {
+     "id": "3VEV9UsGggVjjiworiuscR",
+     "title": "Colonel Hathi's March",
+     "pop": 52,
+     "artists": "J. Pat O'Malley, Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d897c1143b832479966b407d",
+     "uri": "spotify:track:3VEV9UsGggVjjiworiuscR",
+     "preview": "https://p.scdn.co/mp3-preview/00a9f912c0f46000895f81aadd8e841f617074cf",
+     "cut": false
+    },
+    {
+     "id": "35mtjM30xXExEbkEj3z1a0",
+     "title": "That's What Friends Are For",
+     "pop": 52,
+     "artists": "Chad Stuart, J. Pat O'Malley, Tim Hudson, Digby Wolfe, Thurl Ravenscroft, Bruce Reitherman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d897c1143b832479966b407d",
+     "uri": "spotify:track:35mtjM30xXExEbkEj3z1a0",
+     "preview": "https://p.scdn.co/mp3-preview/65642e4e51f86f95ae0d813a74b16d6a3d7d7a7f",
+     "cut": false
+    },
+    {
+     "id": "2geMgD0SjUMcnnc0G0ftpg",
+     "title": "My Own Home",
+     "pop": 43,
+     "artists": "Darleen Carr",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d897c1143b832479966b407d",
+     "uri": "spotify:track:2geMgD0SjUMcnnc0G0ftpg",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "44829YKHiEgkzKCnKTqJuO",
+     "title": "Trust in Me",
+     "pop": 42,
+     "artists": "Sterling Holloway",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d897c1143b832479966b407d",
+     "uri": "spotify:track:44829YKHiEgkzKCnKTqJuO",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "robinhood",
+   "title": "Robin Hood",
+   "year": 1973,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a806957a9fde27fbcdea70f4",
+   "bar": 40,
+   "songs": [
+    {
+     "id": "0mWXrr6HQZUhCQG4JMkT2e",
+     "title": "Oo-De-Lally",
+     "pop": 57,
+     "artists": "Roger Miller",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0213d52f2dc6820554eebc4ef8",
+     "uri": "spotify:track:0mWXrr6HQZUhCQG4JMkT2e",
+     "preview": "https://p.scdn.co/mp3-preview/d2011f29baae3ae59678fa867ca51ce0821ab803",
+     "cut": false
+    },
+    {
+     "id": "7pVIUDIC2D27TxFqAz4pOZ",
+     "title": "Love",
+     "pop": 44,
+     "artists": "Nancy Adams",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020017d5726d9b61484d120d8a",
+     "uri": "spotify:track:7pVIUDIC2D27TxFqAz4pOZ",
+     "preview": "https://p.scdn.co/mp3-preview/c2e1c94ba75d5715d588f2ddd4173c777c4f6347",
+     "cut": false
+    },
+    {
+     "id": "3DEf8ugetS9JTYlmDOHNkw",
+     "title": "The Phony King of England",
+     "pop": 16,
+     "artists": "Phil Harris, Andy Devine",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a7fda3eb189fc3ffe992eabb",
+     "uri": "spotify:track:3DEf8ugetS9JTYlmDOHNkw",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": [
+    "Not in Nottingham"
+   ]
+  },
+  {
+   "id": "pooh",
+   "title": "The Many Adventures of Winnie the Pooh",
+   "year": 1977,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273154410c53aa395b828551a24",
+   "bar": 40,
+   "songs": [
+    {
+     "id": "0eMSzhSzThRRUfRf67uVZw",
+     "title": "Winnie the Pooh",
+     "pop": 51,
+     "artists": "Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d4bb6ad42bc0e8040245df5e",
+     "uri": "spotify:track:0eMSzhSzThRRUfRf67uVZw",
+     "preview": "https://p.scdn.co/mp3-preview/f48dc2a07da2e44cb7dfce1725abefb85c8ef58a",
+     "cut": false
+    },
+    {
+     "id": "26pgDPmuZy1dmC14jxAdA0",
+     "title": "The Wonderful Thing About Tiggers",
+     "pop": 48,
+     "artists": "Tigger, Jim Cummings",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ea64ccdfa35a32dddeaec8fc",
+     "uri": "spotify:track:26pgDPmuZy1dmC14jxAdA0",
+     "preview": "https://p.scdn.co/mp3-preview/3b261bce740dae250a7bfc5cc9a4f4cc689aaf44",
+     "cut": false
+    },
+    {
+     "id": "5U0Agb0MXrC72A8VrjJR4R",
+     "title": "The Rain, Rain, Rain Came Down, Down, Down",
+     "pop": 45,
+     "artists": "Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e026ea0261883cfe15d8cbb85f7",
+     "uri": "spotify:track:5U0Agb0MXrC72A8VrjJR4R",
+     "preview": "https://p.scdn.co/mp3-preview/c82ec124ef2099e4b632d2eb261f16ae7a00c263",
+     "cut": false
+    },
+    {
+     "id": "3yzp3WHkgV2ZeDp9lPLklW",
+     "title": "Heffalumps and Woozles",
+     "pop": 23,
+     "artists": "Disney Studio Chorus",
+     "picture": "https://i.scdn.co/image/ab67616d00001e026ea0261883cfe15d8cbb85f7",
+     "uri": "spotify:track:3yzp3WHkgV2ZeDp9lPLklW",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": [
+    "Up, Down and Touch the Ground",
+    "Rumbly in My Tumbly",
+    "Little Black Rain Cloud",
+    "Mind Over Matter",
+    "A Rather Blustery Day",
+    "Hip Hip Pooh-Ray"
+   ]
+  },
+  {
+   "id": "mermaid",
+   "title": "The Little Mermaid",
+   "year": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396cb978bc45a49ad47e1a288",
+   "bar": 58.3,
+   "songs": [
+    {
+     "id": "6oYkwjI1TKP9D0Y9II1GT7",
+     "title": "Under the Sea",
+     "pop": 72,
+     "artists": "Alan Menken, Howard Ashman, Samuel E. Wright, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296029fe9e2624ccf9ff08ba8",
+     "uri": "spotify:track:6oYkwjI1TKP9D0Y9II1GT7",
+     "preview": "https://p.scdn.co/mp3-preview/dbae7b4a4937fc6bdf00fa8557642eea9596e910",
+     "cut": false
+    },
+    {
+     "id": "7tUSJY4nsDBJTjd1UXKRsT",
+     "title": "Part of Your World",
+     "pop": 70,
+     "artists": "Alan Menken, Howard Ashman, Jodi Benson, Disney, J.A.C. Redford",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296029fe9e2624ccf9ff08ba8",
+     "uri": "spotify:track:7tUSJY4nsDBJTjd1UXKRsT",
+     "preview": "https://p.scdn.co/mp3-preview/0355f5931fb9c39d55d20eeecdc63c313dc91a12",
+     "cut": false
+    },
+    {
+     "id": "7zsw78LtXUD7JfEwH64HK2",
+     "title": "Poor Unfortunate Souls",
+     "pop": 63,
+     "artists": "Howard Ashman, Alan Menken, Pat Carroll, Disney, J.A.C. Redford",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296029fe9e2624ccf9ff08ba8",
+     "uri": "spotify:track:7zsw78LtXUD7JfEwH64HK2",
+     "preview": "https://p.scdn.co/mp3-preview/605d50cffd3ea918dcf0bdba2d49feb915ad3bde",
+     "cut": false
+    },
+    {
+     "id": "6CDiKAFgbWXlwQTU59GKYT",
+     "title": "Kiss the Girl",
+     "pop": 60,
+     "artists": "Samuel E. Wright, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296cb978bc45a49ad47e1a288",
+     "uri": "spotify:track:6CDiKAFgbWXlwQTU59GKYT",
+     "preview": "https://p.scdn.co/mp3-preview/807aaea434ccac5f145b768b1687f197f9eb4e0a",
+     "cut": false
+    },
+    {
+     "id": "0rw4aimRycOG0IrUAitxWk",
+     "title": "Les Poissons",
+     "pop": 47,
+     "artists": "Rene Auberjonois, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296cb978bc45a49ad47e1a288",
+     "uri": "spotify:track:0rw4aimRycOG0IrUAitxWk",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "1l8u27rMG73xi00ssZ9Ksv",
+     "title": "Daughters of Triton",
+     "pop": 46,
+     "artists": "Daughters of Triton, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296cb978bc45a49ad47e1a288",
+     "uri": "spotify:track:1l8u27rMG73xi00ssZ9Ksv",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "5P51IRzmscsIaVOHbBsvqB",
+     "title": "Fathoms Below",
+     "pop": 44,
+     "artists": "Ship's Chorus, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0296cb978bc45a49ad47e1a288",
+     "uri": "spotify:track:5P51IRzmscsIaVOHbBsvqB",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "batb",
+   "title": "Beauty and the Beast",
+   "year": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739f4a49acf29330d4385a0e56",
+   "bar": 54.0,
+   "songs": [
+    {
+     "id": "6btdYzQ8eZFBrOlUKVHuz0",
+     "title": "Be Our Guest",
+     "pop": 66,
+     "artists": "Angela Lansbury, Jerry Orbach, Chorus - Beauty And the Beast, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021b0763478740ff80d468fd10",
+     "uri": "spotify:track:6btdYzQ8eZFBrOlUKVHuz0",
+     "preview": "https://p.scdn.co/mp3-preview/7a434d655d7b0caee11c03563a0594d808272eb8",
+     "cut": false
+    },
+    {
+     "id": "2rJFFUEl1LURkV0b0OARXx",
+     "title": "Beauty and the Beast",
+     "pop": 66,
+     "artists": "Angela Lansbury, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021b0763478740ff80d468fd10",
+     "uri": "spotify:track:2rJFFUEl1LURkV0b0OARXx",
+     "preview": "https://p.scdn.co/mp3-preview/7a25db429a9e383c41db2506c0635baed8ccd155",
+     "cut": false
+    },
+    {
+     "id": "0Q4a3PdGEME9w8Jgqa0Gf3",
+     "title": "Belle",
+     "pop": 60,
+     "artists": "Richard White, Paige O'Hara, Chorus - Beauty And the Beast, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021b0763478740ff80d468fd10",
+     "uri": "spotify:track:0Q4a3PdGEME9w8Jgqa0Gf3",
+     "preview": "https://p.scdn.co/mp3-preview/3961ca1f26033c056fd7c92ef93c6f239b26164d",
+     "cut": false
+    },
+    {
+     "id": "0zstgBrV1t1g6n4jHrUVBY",
+     "title": "Gaston",
+     "pop": 58,
+     "artists": "Richard White, Jesse Corti, Chorus - Beauty And the Beast, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021b0763478740ff80d468fd10",
+     "uri": "spotify:track:0zstgBrV1t1g6n4jHrUVBY",
+     "preview": "https://p.scdn.co/mp3-preview/af78845d6315b4953fd455de6fee6709e772e335",
+     "cut": false
+    },
+    {
+     "id": "6mDxu0xwhv5tn1oMTNUypu",
+     "title": "Something There",
+     "pop": 58,
+     "artists": "Robby Benson, Jerry Orbach, Paige O'Hara, Angela Lansbury, David Ogden Stiers, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021b0763478740ff80d468fd10",
+     "uri": "spotify:track:6mDxu0xwhv5tn1oMTNUypu",
+     "preview": "https://p.scdn.co/mp3-preview/5277f5a30d6dad2d977c0a91caa10697e5ac80b5",
+     "cut": false
+    },
+    {
+     "id": "0wKpwcebNS9Fkw7oMbSffP",
+     "title": "The Mob Song",
+     "pop": 49,
+     "artists": "Chorus - Beauty And the Beast, Richard White, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021b0763478740ff80d468fd10",
+     "uri": "spotify:track:0wKpwcebNS9Fkw7oMbSffP",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "076BNCkQ5lhc0V3sep0uIY",
+     "title": "Human Again",
+     "pop": 43,
+     "artists": "Angela Lansbury, David Ogden Stiers, Jerry Orbach, Jo Anne Worley, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e029f4a49acf29330d4385a0e56",
+     "uri": "spotify:track:076BNCkQ5lhc0V3sep0uIY",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "aladdin",
+   "title": "Aladdin",
+   "year": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d6cfbe6229dc73b8f6773196",
+   "bar": 53.0,
+   "songs": [
+    {
+     "id": "1hwdPQtFHISvZ9SXMkNrIK",
+     "title": "A Whole New World",
+     "pop": 70,
+     "artists": "Lea Salonga, Brad Kane, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e024a4b92dcf7a5c51cc4f7424c",
+     "uri": "spotify:track:1hwdPQtFHISvZ9SXMkNrIK",
+     "preview": "https://p.scdn.co/mp3-preview/1fc4877d54173a8d3a5eefb258eb082a24397855",
+     "cut": false
+    },
+    {
+     "id": "0CKmN3Wwk8W4zjU0pqq2cv",
+     "title": "Arabian Nights",
+     "pop": 61,
+     "artists": "Bruce Adler, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d6cfbe6229dc73b8f6773196",
+     "uri": "spotify:track:0CKmN3Wwk8W4zjU0pqq2cv",
+     "preview": "https://p.scdn.co/mp3-preview/22d8f07f50a3119099d7400036e72a0281faf037",
+     "cut": false
+    },
+    {
+     "id": "4wN8Ov3kPZdkJ8XcYxYUGz",
+     "title": "One Jump Ahead",
+     "pop": 58,
+     "artists": "Brad Kane, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d6cfbe6229dc73b8f6773196",
+     "uri": "spotify:track:4wN8Ov3kPZdkJ8XcYxYUGz",
+     "preview": "https://p.scdn.co/mp3-preview/c0be9a171eec202839d0c668dc24f103dcc09bc5",
+     "cut": false
+    },
+    {
+     "id": "6q2r0n2ph4w2p7fLbh5TKK",
+     "title": "Prince Ali",
+     "pop": 58,
+     "artists": "Robin Williams, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d6cfbe6229dc73b8f6773196",
+     "uri": "spotify:track:6q2r0n2ph4w2p7fLbh5TKK",
+     "preview": "https://p.scdn.co/mp3-preview/48717733a3b5f2105d762aecc5f384861d49c278",
+     "cut": false
+    },
+    {
+     "id": "70uZXOG2KTAHwcAgp4QyYr",
+     "title": "Friend Like Me",
+     "pop": 56,
+     "artists": "Robin Williams, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d6cfbe6229dc73b8f6773196",
+     "uri": "spotify:track:70uZXOG2KTAHwcAgp4QyYr",
+     "preview": "https://p.scdn.co/mp3-preview/040c558da9000776062547f2152c4abf63fdc537",
+     "cut": false
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "nightmare",
+   "title": "The Nightmare Before Christmas",
+   "year": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27347cc5d86f3528b233f2b78ff",
+   "bar": 58.3,
+   "songs": [
+    {
+     "id": "01YROQCnF1AQm7SCWJmD2o",
+     "title": "This Is Halloween",
+     "pop": 76,
+     "artists": "The Citizens of Halloween",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0247cc5d86f3528b233f2b78ff",
+     "uri": "spotify:track:01YROQCnF1AQm7SCWJmD2o",
+     "preview": "https://p.scdn.co/mp3-preview/0da67ec3f2b7c2b64154516f22d8ac86a264f15d",
+     "cut": false
+    },
+    {
+     "id": "3fytQQcjEOWXlvI9BDXVcK",
+     "title": "What's This?",
+     "pop": 66,
+     "artists": "Danny Elfman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0247cc5d86f3528b233f2b78ff",
+     "uri": "spotify:track:3fytQQcjEOWXlvI9BDXVcK",
+     "preview": "https://p.scdn.co/mp3-preview/17e872237eaf55fc400b98eb429c519d39541ac4",
+     "cut": false
+    },
+    {
+     "id": "1TctVlWvNpmKGHMuPqJ5G2",
+     "title": "Oogie Boogie's Song",
+     "pop": 63,
+     "artists": "Ed Ivory, Ken Page",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0247cc5d86f3528b233f2b78ff",
+     "uri": "spotify:track:1TctVlWvNpmKGHMuPqJ5G2",
+     "preview": "https://p.scdn.co/mp3-preview/d02f52fda42b00d703b1ee8b955a9f4b17535bd1",
+     "cut": false
+    },
+    {
+     "id": "4VCexsNDyC2j8ZrY34RwV0",
+     "title": "Jack's Lament",
+     "pop": 60,
+     "artists": "Danny Elfman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0247cc5d86f3528b233f2b78ff",
+     "uri": "spotify:track:4VCexsNDyC2j8ZrY34RwV0",
+     "preview": "https://p.scdn.co/mp3-preview/d7301ae1655133a6a3f734e0fa498ca6a427d1f7",
+     "cut": false
+    },
+    {
+     "id": "06iUp1XbbaOvAmzrrZeT32",
+     "title": "Kidnap the Sandy Claws",
+     "pop": 60,
+     "artists": "Danny Elfman, Paul Reubens, Catherine O'Hara",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0247cc5d86f3528b233f2b78ff",
+     "uri": "spotify:track:06iUp1XbbaOvAmzrrZeT32",
+     "preview": "https://p.scdn.co/mp3-preview/64a3f4ac57c417e029b45fb41d7a6f3a281d5bdb",
+     "cut": false
+    },
+    {
+     "id": "0Zj3Ihs4nn3G3xZ2LKLEbP",
+     "title": "Sally's Song",
+     "pop": 60,
+     "artists": "Catherine O'Hara",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0247cc5d86f3528b233f2b78ff",
+     "uri": "spotify:track:0Zj3Ihs4nn3G3xZ2LKLEbP",
+     "preview": "https://p.scdn.co/mp3-preview/63f31b111978440784a93f06d2a003617f3f23ae",
+     "cut": false
+    },
+    {
+     "id": "76shFkz0pNqZGgP6Dd50Xo",
+     "title": "Town Meeting Song",
+     "pop": 54,
+     "artists": "Cast - The Nightmare Before Christmas, Danny Elfman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ff2684642c23615f628260ba",
+     "uri": "spotify:track:76shFkz0pNqZGgP6Dd50Xo",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "6E5SW8hID03jCoUQG1BApL",
+     "title": "Making Christmas",
+     "pop": 54,
+     "artists": "The Citizens of Halloween, Danny Elfman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ff2684642c23615f628260ba",
+     "uri": "spotify:track:6E5SW8hID03jCoUQG1BApL",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "0Ywg5t3A8dbO1WgvPJDeWG",
+     "title": "Jack's Obsession",
+     "pop": 53,
+     "artists": "Cast - The Nightmare Before Christmas, Danny Elfman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ff2684642c23615f628260ba",
+     "uri": "spotify:track:0Ywg5t3A8dbO1WgvPJDeWG",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "2Au1ALbbMHQ6TSotbB5NUS",
+     "title": "Poor Jack",
+     "pop": 51,
+     "artists": "Danny Elfman",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ff2684642c23615f628260ba",
+     "uri": "spotify:track:2Au1ALbbMHQ6TSotbB5NUS",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "lionking",
+   "title": "The Lion King",
+   "year": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273660aadbda2da6b1c2dd3d1a5",
+   "bar": 59.3,
+   "songs": [
+    {
+     "id": "5k3U0OGYBccHdKJJu3HrUN",
+     "title": "Hakuna Matata",
+     "pop": 71,
+     "artists": "Nathan Lane, Ernie Sabella, Jason Weaver, Joseph Williams",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02660aadbda2da6b1c2dd3d1a5",
+     "uri": "spotify:track:5k3U0OGYBccHdKJJu3HrUN",
+     "preview": "https://p.scdn.co/mp3-preview/ef45ad0f7ac4794d6b0c503e5b7a84e09ff8ff0f",
+     "cut": false
+    },
+    {
+     "id": "0qxtQ8rf3W1nId3D2r0xH4",
+     "title": "I Just Can't Wait to Be King",
+     "pop": 69,
+     "artists": "Jason Weaver, Rowan Atkinson, Laura Williams",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02660aadbda2da6b1c2dd3d1a5",
+     "uri": "spotify:track:0qxtQ8rf3W1nId3D2r0xH4",
+     "preview": "https://p.scdn.co/mp3-preview/c1067d856f76e22eb23e6984964b52e0909294c3",
+     "cut": false
+    },
+    {
+     "id": "5E8yddtSG3sH4hw2SfwcgW",
+     "title": "Can You Feel the Love Tonight",
+     "pop": 68,
+     "artists": "Joseph Williams, Sally Dworsky, Nathan Lane, Ernie Sabella, Kristle Edwards",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02660aadbda2da6b1c2dd3d1a5",
+     "uri": "spotify:track:5E8yddtSG3sH4hw2SfwcgW",
+     "preview": "https://p.scdn.co/mp3-preview/9ce2bc4a3802a7ef9dec4ea10348fd03cbe0d173",
+     "cut": false
+    },
+    {
+     "id": "0HU5JnVaKNTWf6GykV9Zn8",
+     "title": "Circle of Life",
+     "pop": 67,
+     "artists": "Carmen Twillie, Lebo M.",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02660aadbda2da6b1c2dd3d1a5",
+     "uri": "spotify:track:0HU5JnVaKNTWf6GykV9Zn8",
+     "preview": "https://p.scdn.co/mp3-preview/e2d4ec541a26af18addd939242d6bc312e0e8421",
+     "cut": false
+    },
+    {
+     "id": "34nxgXFCPzDphUJGuRsn10",
+     "title": "Be Prepared",
+     "pop": 64,
+     "artists": "Jeremy Irons, Whoopi Goldberg, Cheech Marin, Jim Cummings",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02660aadbda2da6b1c2dd3d1a5",
+     "uri": "spotify:track:34nxgXFCPzDphUJGuRsn10",
+     "preview": "https://p.scdn.co/mp3-preview/32628f9050bbb66efc64267a3dc10c23a3e31323",
+     "cut": false
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "pocahontas",
+   "title": "Pocahontas",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273281dfd7af2ee99a124404623",
+   "bar": 52.0,
+   "songs": [
+    {
+     "id": "1OYOLWqKmhkFIx2KC9ek1a",
+     "title": "Colors of the Wind",
+     "pop": 69,
+     "artists": "Judy Kuhn",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:1OYOLWqKmhkFIx2KC9ek1a",
+     "preview": "https://p.scdn.co/mp3-preview/4640963cdf1daeec99c95085ae3af3dec1cd2c3c",
+     "cut": false
+    },
+    {
+     "id": "6P316E7tFylzpVrDrXVF9s",
+     "title": "Just Around the Riverbend",
+     "pop": 66,
+     "artists": "Judy Kuhn",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:6P316E7tFylzpVrDrXVF9s",
+     "preview": "https://p.scdn.co/mp3-preview/6f20baad9c8771b7acaf89d08a44ce9e05976a63",
+     "cut": false
+    },
+    {
+     "id": "41uJggpcL0qwQasVkKV50y",
+     "title": "Mine, Mine, Mine",
+     "pop": 51,
+     "artists": "David Ogden Stiers, Mel Gibson",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:41uJggpcL0qwQasVkKV50y",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "38v2hDgHiRf1HFLnE0Czht",
+     "title": "Steady as the Beating Drum",
+     "pop": 49,
+     "artists": "Chorus - Pocahontas",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:38v2hDgHiRf1HFLnE0Czht",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "2VnVfGZuVCQKm9xBTuWM7N",
+     "title": "Savages",
+     "pop": 49,
+     "artists": "Chorus - Pocahontas, David Ogden Stiers, Jim Cummings",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:2VnVfGZuVCQKm9xBTuWM7N",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "1XFcEgXgdWq04c8DPfOwjk",
+     "title": "If I Never Knew You",
+     "pop": 48,
+     "artists": "Jon Secada, Shanice",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0221fbb31664019c8ba3211a5d",
+     "uri": "spotify:track:1XFcEgXgdWq04c8DPfOwjk",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "52G36DyYUiskqVkp9y2aOJ",
+     "title": "Listen with Your Heart",
+     "pop": 46,
+     "artists": "Linda Hunt, Bobbi Page",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:52G36DyYUiskqVkp9y2aOJ",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "1R0U7815KtdkiBvWvonfx0",
+     "title": "The Virginia Company",
+     "pop": 45,
+     "artists": "Chorus - Pocahontas",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02281dfd7af2ee99a124404623",
+     "uri": "spotify:track:1R0U7815KtdkiBvWvonfx0",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "goofy",
+   "title": "A Goofy Movie",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27314574fcb569eeea21f829bb4",
+   "bar": 50.7,
+   "songs": [
+    {
+     "id": "7lPxGs556PD8H3bUd9LzHp",
+     "title": "Eye to Eye",
+     "pop": 67,
+     "artists": "Tevin Campbell, Rosie Gaines",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0214574fcb569eeea21f829bb4",
+     "uri": "spotify:track:7lPxGs556PD8H3bUd9LzHp",
+     "preview": "https://p.scdn.co/mp3-preview/0d1854ed15fe4c3261440b5993a52e4fb8b35d81",
+     "cut": false
+    },
+    {
+     "id": "48UDhM2xL9wUuYLfrpK2Jv",
+     "title": "Stand Out",
+     "pop": 63,
+     "artists": "Tevin Campbell",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0214574fcb569eeea21f829bb4",
+     "uri": "spotify:track:48UDhM2xL9wUuYLfrpK2Jv",
+     "preview": "https://p.scdn.co/mp3-preview/512c5b3487fe46f4babc413efa186a63ed4fb68b",
+     "cut": false
+    },
+    {
+     "id": "79oesFYaS2VT39ShdA19u9",
+     "title": "After Today",
+     "pop": 52,
+     "artists": "Aaron Lohr, Chorus - After Today",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0214574fcb569eeea21f829bb4",
+     "uri": "spotify:track:79oesFYaS2VT39ShdA19u9",
+     "preview": "https://p.scdn.co/mp3-preview/fc41f7dbdb7850cc5d4e0a5474073789599e4f42",
+     "cut": false
+    },
+    {
+     "id": "07XDfjpXYL8T0wOGMk81Xr",
+     "title": "On the Open Road",
+     "pop": 52,
+     "artists": "Aaron Lohr, Bill Farmer, Chorus - On The Open Road",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0214574fcb569eeea21f829bb4",
+     "uri": "spotify:track:07XDfjpXYL8T0wOGMk81Xr",
+     "preview": "https://p.scdn.co/mp3-preview/763772c8d0f8f30838882184860f6f287a1b68a8",
+     "cut": false
+    },
+    {
+     "id": "7yE8qt9AfZ7sYJ6q6NwXj5",
+     "title": "Lester's Possum Park",
+     "pop": 35,
+     "artists": "Chorus - Lester's Possum Park, Kevin Quinn",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0214574fcb569eeea21f829bb4",
+     "uri": "spotify:track:7yE8qt9AfZ7sYJ6q6NwXj5",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "hunchback",
+   "title": "The Hunchback of Notre Dame",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a45790b93f47d427a2aefa9d",
+   "bar": 42.0,
+   "songs": [
+    {
+     "id": "7cX2nwvVfWW3bfScg2f15K",
+     "title": "Out There",
+     "pop": 54,
+     "artists": "Tony Jay, Tom Hulce",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:7cX2nwvVfWW3bfScg2f15K",
+     "preview": "https://p.scdn.co/mp3-preview/b80b164232ed4e9c56c3ffd6d8a0e9e9563126db",
+     "cut": false
+    },
+    {
+     "id": "47Wo2LeGbzdZTdEFNRZXV0",
+     "title": "The Bells of Notre Dame",
+     "pop": 51,
+     "artists": "David Ogden Stiers, Tony Jay, Paul Kandel, Chorus - The Hunchback Of Notre Dame",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:47Wo2LeGbzdZTdEFNRZXV0",
+     "preview": "https://p.scdn.co/mp3-preview/6c75277a6676d4d08173a2c95d83f00db48e257a",
+     "cut": false
+    },
+    {
+     "id": "67KymXb4OUQtUlO31EFOjS",
+     "title": "God Help the Outcasts",
+     "pop": 51,
+     "artists": "Heidi Mollenhauer, Chorus - The Hunchback Of Notre Dame",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:67KymXb4OUQtUlO31EFOjS",
+     "preview": "https://p.scdn.co/mp3-preview/5ab108ce18b61849792f2caa443f5014542b2756",
+     "cut": false
+    },
+    {
+     "id": "4rp9YObc6Q5xc6X1S8c7m9",
+     "title": "Heaven's Light / Hellfire",
+     "pop": 51,
+     "artists": "Tony Jay, Tom Hulce, Chorus - The Hunchback Of Notre Dame",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:4rp9YObc6Q5xc6X1S8c7m9",
+     "preview": "https://p.scdn.co/mp3-preview/cc9e91adc0ceb32053ebae3e4fd9354b095e4ec0",
+     "cut": false
+    },
+    {
+     "id": "3BoaBZQsCU12IEEJeficPS",
+     "title": "A Guy Like You",
+     "pop": 46,
+     "artists": "Charles Kimbrough, Mary Wickes, Jason Alexander, Mary Stout",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:3BoaBZQsCU12IEEJeficPS",
+     "preview": "https://p.scdn.co/mp3-preview/da5e14b417dedb90a26fb02432a03f63fad66c0f",
+     "cut": false
+    },
+    {
+     "id": "7JIvgoalTwUz528BVYXBto",
+     "title": "Topsy Turvy",
+     "pop": 42,
+     "artists": "Paul Kandel, Chorus - The Hunchback Of Notre Dame",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:7JIvgoalTwUz528BVYXBto",
+     "preview": "https://p.scdn.co/mp3-preview/4143b2eb65499a39ee67ea781a86a094dc85427c",
+     "cut": false
+    },
+    {
+     "id": "5iI1EQlyyo8FzkdT7XnTd7",
+     "title": "The Court of Miracles",
+     "pop": 37,
+     "artists": "Paul Kandel, Chorus - The Hunchback Of Notre Dame",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a45790b93f47d427a2aefa9d",
+     "uri": "spotify:track:5iI1EQlyyo8FzkdT7XnTd7",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "hercules",
+   "title": "Hercules",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f6a713be4f418307ab7ffaf4",
+   "bar": 60.7,
+   "songs": [
+    {
+     "id": "0PKmDncVOiNQLO6D1P6PXi",
+     "title": "I Won't Say (I'm in Love)",
+     "pop": 73,
+     "artists": "Susan Egan, Cheryl Freeman, LaChanze, Vaneese Thomas, Lillias White, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
+     "uri": "spotify:track:0PKmDncVOiNQLO6D1P6PXi",
+     "preview": "https://p.scdn.co/mp3-preview/dd79062f0b7dcd803762f92ba65927271dce46d0",
+     "cut": false
+    },
+    {
+     "id": "0D1OY0M5A0qD5HGBvFmFid",
+     "title": "Go the Distance",
+     "pop": 71,
+     "artists": "Roger Bart, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
+     "uri": "spotify:track:0D1OY0M5A0qD5HGBvFmFid",
+     "preview": "https://p.scdn.co/mp3-preview/f0a73b723f279330ca2df2adbca3872b7bab5a3a",
+     "cut": false
+    },
+    {
+     "id": "4zDfgax6Ihb0UWdour1ZEs",
+     "title": "Zero to Hero",
+     "pop": 68,
+     "artists": "Chorus - Hercules, Lillias White, Cheryl Freeman, LaChanze, Roz Ryan, Vaneese Thomas, Tawatha Agee, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
+     "uri": "spotify:track:4zDfgax6Ihb0UWdour1ZEs",
+     "preview": "https://p.scdn.co/mp3-preview/7c0a3f29dc91503b8177cc3e3190423d416c0c69",
+     "cut": false
+    },
+    {
+     "id": "6uW03WHG3qv2FzxPIW6SUP",
+     "title": "The Gospel Truth",
+     "pop": 61,
+     "artists": "Cheryl Freeman, LaChanze, Vaneese Thomas, Lillias White, Roz Ryan, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
+     "uri": "spotify:track:6uW03WHG3qv2FzxPIW6SUP",
+     "preview": "https://p.scdn.co/mp3-preview/a85fcb969c2443df516ef77d281ecc0418d17758",
+     "cut": false
+    },
+    {
+     "id": "64Eug7tFE4KWJNQUE73BGe",
+     "title": "A Star Is Born",
+     "pop": 55,
+     "artists": "Cheryl Freeman, LaChanze, Vaneese Thomas, Lillias White, Roz Ryan, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
+     "uri": "spotify:track:64Eug7tFE4KWJNQUE73BGe",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "0Z06gAgsGv5hsLzvC06XMP",
+     "title": "One Last Hope",
+     "pop": 53,
+     "artists": "Danny DeVito, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f6a713be4f418307ab7ffaf4",
+     "uri": "spotify:track:0Z06gAgsGv5hsLzvC06XMP",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "mulan",
+   "title": "Mulan",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27388781d268ea3b5a35518eecc",
+   "bar": 60.7,
+   "songs": [
+    {
+     "id": "28UMEtwyUUy5u0UWOVHwiI",
+     "title": "I'll Make a Man Out of You",
+     "pop": 76,
+     "artists": "Donny Osmond, Chorus - Mulan, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0288781d268ea3b5a35518eecc",
+     "uri": "spotify:track:28UMEtwyUUy5u0UWOVHwiI",
+     "preview": "https://p.scdn.co/mp3-preview/25123da97cbc4e9bd7c5bf1cfa3eeecb0bdd15ce",
+     "cut": false
+    },
+    {
+     "id": "2AILbz83cBnrAMAG06rZts",
+     "title": "Reflection",
+     "pop": 70,
+     "artists": "Lea Salonga, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0288781d268ea3b5a35518eecc",
+     "uri": "spotify:track:2AILbz83cBnrAMAG06rZts",
+     "preview": "https://p.scdn.co/mp3-preview/34a72b7563d5ba864cd9a0a2827ed6b21ff9e019",
+     "cut": false
+    },
+    {
+     "id": "3wjgPeXocinhLyPL37p70e",
+     "title": "A Girl Worth Fighting For",
+     "pop": 66,
+     "artists": "Lea Salonga, Harvey Fierstein, Matthew Wilder, James Hong, Jerry Tondo, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0288781d268ea3b5a35518eecc",
+     "uri": "spotify:track:3wjgPeXocinhLyPL37p70e",
+     "preview": "https://p.scdn.co/mp3-preview/bc058afc00ebb70364e0fb0d7fda57026a9c12e2",
+     "cut": false
+    },
+    {
+     "id": "78EMhiyAcalWWtnpk20Eoo",
+     "title": "Honor to Us All",
+     "pop": 65,
+     "artists": "Lea Salonga, Beth Fowler, Marni Nixon, Chorus - Mulan, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0288781d268ea3b5a35518eecc",
+     "uri": "spotify:track:78EMhiyAcalWWtnpk20Eoo",
+     "preview": "https://p.scdn.co/mp3-preview/9da00a8033993528df6e375386bd182cbe74ef90",
+     "cut": false
+    },
+    {
+     "id": "2MkfKcX0Q3xquEjcKqRyDK",
+     "title": "True to Your Heart",
+     "pop": 49,
+     "artists": "98º, Stevie Wonder",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0288781d268ea3b5a35518eecc",
+     "uri": "spotify:track:2MkfKcX0Q3xquEjcKqRyDK",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "tarzan",
+   "title": "Tarzan",
+   "year": 1999,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ba44f1ff74c2c7c2da6e4c3f",
+   "bar": 59.3,
+   "songs": [
+    {
+     "id": "4Y8vb1uy9IjM2V1hqvrAid",
+     "title": "You'll Be in My Heart",
+     "pop": 75,
+     "artists": "Phil Collins, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ba44f1ff74c2c7c2da6e4c3f",
+     "uri": "spotify:track:4Y8vb1uy9IjM2V1hqvrAid",
+     "preview": "https://p.scdn.co/mp3-preview/566ce940062b32b14d1b0fb65a0b73294c0546c7",
+     "cut": false
+    },
+    {
+     "id": "3T74kgnbHw8JqkYGJKD4Tl",
+     "title": "Strangers Like Me",
+     "pop": 69,
+     "artists": "Phil Collins, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ba44f1ff74c2c7c2da6e4c3f",
+     "uri": "spotify:track:3T74kgnbHw8JqkYGJKD4Tl",
+     "preview": "https://p.scdn.co/mp3-preview/69370e95ee1ad255d60b741411c52d9a12b323f7",
+     "cut": false
+    },
+    {
+     "id": "3icOFPIciIN8FQSyVlpYSF",
+     "title": "Two Worlds",
+     "pop": 64,
+     "artists": "Phil Collins, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ba44f1ff74c2c7c2da6e4c3f",
+     "uri": "spotify:track:3icOFPIciIN8FQSyVlpYSF",
+     "preview": "https://p.scdn.co/mp3-preview/3735831928351e1db0e89d9c72635b7b9ecb084d",
+     "cut": false
+    },
+    {
+     "id": "1LhFadk0aWYczltTjIbFlI",
+     "title": "Son of Man",
+     "pop": 63,
+     "artists": "Phil Collins, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ba44f1ff74c2c7c2da6e4c3f",
+     "uri": "spotify:track:1LhFadk0aWYczltTjIbFlI",
+     "preview": "https://p.scdn.co/mp3-preview/9c694775c2426eae9e4f61b62d7429f4bb1c7c3b",
+     "cut": false
+    },
+    {
+     "id": "4qn3XK6IW2cKjWjSk37t6p",
+     "title": "Trashin' the Camp",
+     "pop": 57,
+     "artists": "Rosie O'Donnell, Phil Collins, Cast - Tarzan, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02ba44f1ff74c2c7c2da6e4c3f",
+     "uri": "spotify:track:4qn3XK6IW2cKjWjSk37t6p",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "brotherbear",
+   "title": "Brother Bear",
+   "year": 2003,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eb02d5af28b4cbed922cb2ea",
+   "bar": 47.0,
+   "songs": [
+    {
+     "id": "7wjiMdiSgsL9Vkrwb10Num",
+     "title": "On My Way",
+     "pop": 64,
+     "artists": "Phil Collins",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02eb02d5af28b4cbed922cb2ea",
+     "uri": "spotify:track:7wjiMdiSgsL9Vkrwb10Num",
+     "preview": "https://p.scdn.co/mp3-preview/0c74ab24c68502f5aeffad7e0d0e7ed632e0bf5c",
+     "cut": false
+    },
+    {
+     "id": "400abutrj9yS5YBkd3fE6P",
+     "title": "Look Through My Eyes",
+     "pop": 56,
+     "artists": "Phil Collins",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02eb02d5af28b4cbed922cb2ea",
+     "uri": "spotify:track:400abutrj9yS5YBkd3fE6P",
+     "preview": "https://p.scdn.co/mp3-preview/0e0fdbec81a1ed258a2af4f47b7092f4a09afef6",
+     "cut": false
+    },
+    {
+     "id": "3oEllCjRbaRJrZKtZVLsDJ",
+     "title": "Transformation",
+     "pop": 51,
+     "artists": "Bulgarian Women's Choir",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02eb02d5af28b4cbed922cb2ea",
+     "uri": "spotify:track:3oEllCjRbaRJrZKtZVLsDJ",
+     "preview": "https://p.scdn.co/mp3-preview/89fec62e58e6473245f7d4eabb6856e28028c48b",
+     "cut": false
+    },
+    {
+     "id": "1Z0FVMu8zaXEVjNitnIk1Q",
+     "title": "Welcome",
+     "pop": 49,
+     "artists": "Phil Collins",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02eb02d5af28b4cbed922cb2ea",
+     "uri": "spotify:track:1Z0FVMu8zaXEVjNitnIk1Q",
+     "preview": "https://p.scdn.co/mp3-preview/9381e361fddea4c618776ab9d631fb14434db557",
+     "cut": false
+    },
+    {
+     "id": "3BIUCVxqnvG0RRpT8jTCW8",
+     "title": "Great Spirits",
+     "pop": 47,
+     "artists": "Tina Turner",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f38f318e862e9fa59f18e9fe",
+     "uri": "spotify:track:3BIUCVxqnvG0RRpT8jTCW8",
+     "preview": "https://p.scdn.co/mp3-preview/870ab71c8011daa144ef1ba73ba03d86e23fbb4f",
+     "cut": false
+    },
+    {
+     "id": "5wkeuyd8h0oEbfE1Zop8Bt",
+     "title": "No Way Out",
+     "pop": 46,
+     "artists": "Phil Collins",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02eb02d5af28b4cbed922cb2ea",
+     "uri": "spotify:track:5wkeuyd8h0oEbfE1Zop8Bt",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "enchanted",
+   "title": "Enchanted",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27315c3e5b8ebd6e282604c7e6f",
+   "bar": 46.3,
+   "songs": [
+    {
+     "id": "1OzSfjFW08DTD51XoNnog7",
+     "title": "That's How You Know",
+     "pop": 61,
+     "artists": "Amy Adams",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0215c3e5b8ebd6e282604c7e6f",
+     "uri": "spotify:track:1OzSfjFW08DTD51XoNnog7",
+     "preview": "https://p.scdn.co/mp3-preview/9749c8905c3aad1ac92ca9987f8be2be031c31f0",
+     "cut": false
+    },
+    {
+     "id": "3XFkhxO5jo2hBOWNzIQ9UB",
+     "title": "So Close",
+     "pop": 58,
+     "artists": "Jon McLaughlin",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0215c3e5b8ebd6e282604c7e6f",
+     "uri": "spotify:track:3XFkhxO5jo2hBOWNzIQ9UB",
+     "preview": "https://p.scdn.co/mp3-preview/8126ad97cf136182058046313f9366be0fad55dd",
+     "cut": false
+    },
+    {
+     "id": "7G061Oqw7NXFr1NDTpXoI4",
+     "title": "Happy Working Song",
+     "pop": 50,
+     "artists": "Amy Adams",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0215c3e5b8ebd6e282604c7e6f",
+     "uri": "spotify:track:7G061Oqw7NXFr1NDTpXoI4",
+     "preview": "https://p.scdn.co/mp3-preview/b25e6a6b69e2817ca78ea27215e2a415d26de383",
+     "cut": false
+    },
+    {
+     "id": "124q3N9qd4r8KbeuYouvr9",
+     "title": "Ever Ever After",
+     "pop": 50,
+     "artists": "Carrie Underwood",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0215c3e5b8ebd6e282604c7e6f",
+     "uri": "spotify:track:124q3N9qd4r8KbeuYouvr9",
+     "preview": "https://p.scdn.co/mp3-preview/094b75a62831d66c8d6a62be4a917e04030bc21a",
+     "cut": false
+    },
+    {
+     "id": "0enYe3J97eUBaxSbZvYNsQ",
+     "title": "True Love's Kiss",
+     "pop": 46,
+     "artists": "Amy Adams, James Marsden",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0215c3e5b8ebd6e282604c7e6f",
+     "uri": "spotify:track:0enYe3J97eUBaxSbZvYNsQ",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "ptf",
+   "title": "The Princess and the Frog",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d5758ffb1632e086776cf14d",
+   "bar": 54.3,
+   "songs": [
+    {
+     "id": "2GLyruWagsv8o7aGNXboH1",
+     "title": "Almost There",
+     "pop": 66,
+     "artists": "Anika Noni Rose",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:2GLyruWagsv8o7aGNXboH1",
+     "preview": "https://p.scdn.co/mp3-preview/3a90d740ae5a848282de69827015b22c599937cb",
+     "cut": false
+    },
+    {
+     "id": "14mNTV7rsvzkVfBmRepX1X",
+     "title": "Friends on the Other Side",
+     "pop": 64,
+     "artists": "Keith David",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:14mNTV7rsvzkVfBmRepX1X",
+     "preview": "https://p.scdn.co/mp3-preview/b1e52649f4071e11e71b34482e141ba0e575e8f4",
+     "cut": false
+    },
+    {
+     "id": "7kh64k3P9Fk4EsA6vOdwmj",
+     "title": "Dig a Little Deeper",
+     "pop": 63,
+     "artists": "Jenifer Lewis, The Pinnacle Gospel Choir",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:7kh64k3P9Fk4EsA6vOdwmj",
+     "preview": "https://p.scdn.co/mp3-preview/bcc8f0feaa37d61fda07ac4baf52c72c74eaf735",
+     "cut": false
+    },
+    {
+     "id": "1fvc8FP8MUrIbHGYb4kF89",
+     "title": "Down in New Orleans",
+     "pop": 61,
+     "artists": "Anika Noni Rose",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:1fvc8FP8MUrIbHGYb4kF89",
+     "preview": "https://p.scdn.co/mp3-preview/449c1e6c051a19fc15edc93fec13666255feb246",
+     "cut": false
+    },
+    {
+     "id": "5d22scOOfbrK7GHy3ZTT3s",
+     "title": "Ma Belle Evangeline",
+     "pop": 59,
+     "artists": "Jim Cummings, Terence Blanchard",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:5d22scOOfbrK7GHy3ZTT3s",
+     "preview": "https://p.scdn.co/mp3-preview/a86fa05a9c42d5de2f441c2f0433cbfb950f9f27",
+     "cut": false
+    },
+    {
+     "id": "76ati4YtRJe4vkpcL5VFy5",
+     "title": "Never Knew I Needed",
+     "pop": 57,
+     "artists": "Ne-Yo",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:76ati4YtRJe4vkpcL5VFy5",
+     "preview": "https://p.scdn.co/mp3-preview/2436f3245dd4d9cbe2d78f5208f61a6ade9674de",
+     "cut": false
+    },
+    {
+     "id": "0q04KQFnfSlse8u0CFGx29",
+     "title": "When We're Human",
+     "pop": 56,
+     "artists": "Michael-Leon Wooley, Bruno Campos, Anika Noni Rose, Terence Blanchard",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:0q04KQFnfSlse8u0CFGx29",
+     "preview": "https://p.scdn.co/mp3-preview/98d2db3cd2af97e7c240a2c8e45e0fb20ef98fa5",
+     "cut": false
+    },
+    {
+     "id": "4iwVH2SWwtbgC52nmEjbIt",
+     "title": "Gonna Take You There",
+     "pop": 54,
+     "artists": "Jim Cummings, Terrance Simien",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02d5758ffb1632e086776cf14d",
+     "uri": "spotify:track:4iwVH2SWwtbgC52nmEjbIt",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "tangled",
+   "title": "Tangled",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fdb9c2e57d53776211cfac3e",
+   "bar": 60.0,
+   "songs": [
+    {
+     "id": "6klpXs2uAjagnZMFkt4qkl",
+     "title": "I See the Light",
+     "pop": 74,
+     "artists": "Mandy Moore, Zachary Levi, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+     "uri": "spotify:track:6klpXs2uAjagnZMFkt4qkl",
+     "preview": "https://p.scdn.co/mp3-preview/62da5563f89013cf2d2b7e45e894f8c93c5f9008",
+     "cut": false
+    },
+    {
+     "id": "03xWMkKEbeO4SnylA53ipj",
+     "title": "When Will My Life Begin",
+     "pop": 71,
+     "artists": "Mandy Moore, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+     "uri": "spotify:track:03xWMkKEbeO4SnylA53ipj",
+     "preview": "https://p.scdn.co/mp3-preview/958f546dc085e6df978ca8eb84b14e493ca2d1b8",
+     "cut": false
+    },
+    {
+     "id": "3eR3lWuvQqOzhTn91nbRCa",
+     "title": "Something That I Want",
+     "pop": 65,
+     "artists": "Grace Potter, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+     "uri": "spotify:track:3eR3lWuvQqOzhTn91nbRCa",
+     "preview": "https://p.scdn.co/mp3-preview/e52725e8b5c3fd91a6f53fd90992c0dc1e6eeef2",
+     "cut": false
+    },
+    {
+     "id": "0TCt7OFRdD8PQ6vTRQxNgQ",
+     "title": "I've Got a Dream",
+     "pop": 64,
+     "artists": "Mandy Moore, Brad Garrett, Ensemble - Tangled, Zachary Levi, Jeffrey Tambor, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+     "uri": "spotify:track:0TCt7OFRdD8PQ6vTRQxNgQ",
+     "preview": "https://p.scdn.co/mp3-preview/799537a15f3720a02a53aaff5493aad516c17f7b",
+     "cut": false
+    },
+    {
+     "id": "1lOSxJNCLvWm2bYaTcTSmK",
+     "title": "Mother Knows Best",
+     "pop": 63,
+     "artists": "Donna Murphy, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+     "uri": "spotify:track:1lOSxJNCLvWm2bYaTcTSmK",
+     "preview": "https://p.scdn.co/mp3-preview/487021e57c4607602c6789e404a759a391de84fb",
+     "cut": false
+    },
+    {
+     "id": "75VVIB2x1h6BfxD2PqOO57",
+     "title": "Healing Incantation",
+     "pop": 59,
+     "artists": "Mandy Moore, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+     "uri": "spotify:track:75VVIB2x1h6BfxD2PqOO57",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "frozen",
+   "title": "Frozen",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730daf9be357bca23492aa09e8",
+   "bar": 66.0,
+   "songs": [
+    {
+     "id": "0qcr5FMsEO85NAQjrlDRKo",
+     "title": "Let It Go",
+     "pop": 80,
+     "artists": "Idina Menzel, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:0qcr5FMsEO85NAQjrlDRKo",
+     "preview": "https://p.scdn.co/mp3-preview/f7bd2640bfcd23fa3476dc6982937bafec9dc98c",
+     "cut": false
+    },
+    {
+     "id": "2yi7HZrBOC4bMUSTcs4VK6",
+     "title": "Do You Want to Build a Snowman?",
+     "pop": 75,
+     "artists": "Kristen Bell, Agatha Lee Monn, Katie Lopez, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:2yi7HZrBOC4bMUSTcs4VK6",
+     "preview": "https://p.scdn.co/mp3-preview/84fb8416ba9946b464d734ecddf8ec312b5eb8a7",
+     "cut": false
+    },
+    {
+     "id": "70b5Sq3ePOu3Gqg0hjlOtR",
+     "title": "For the First Time in Forever",
+     "pop": 73,
+     "artists": "Kristen Bell, Idina Menzel, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:70b5Sq3ePOu3Gqg0hjlOtR",
+     "preview": "https://p.scdn.co/mp3-preview/e3182b31ac13f766c773ed599f8422b70fe4c179",
+     "cut": false
+    },
+    {
+     "id": "3IPnBzGRMg6BfViFxxa0Gq",
+     "title": "Love Is an Open Door",
+     "pop": 72,
+     "artists": "Kristen Bell, Santino Fontana, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:3IPnBzGRMg6BfViFxxa0Gq",
+     "preview": "https://p.scdn.co/mp3-preview/08919f593b0062783cae03f883e871f45ea0e95a",
+     "cut": false
+    },
+    {
+     "id": "3xDVJcvcKedshWlT3qGSHk",
+     "title": "Frozen Heart",
+     "pop": 68,
+     "artists": "Cast - Frozen, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:3xDVJcvcKedshWlT3qGSHk",
+     "preview": "https://p.scdn.co/mp3-preview/cf0434633b9f43241e185622cb5bdccb444a1483",
+     "cut": false
+    },
+    {
+     "id": "5covTs92HnHJwAWrXF7l14",
+     "title": "Fixer Upper",
+     "pop": 67,
+     "artists": "Maia Wilson, Cast - Frozen, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:5covTs92HnHJwAWrXF7l14",
+     "preview": "https://p.scdn.co/mp3-preview/47d01ad87254128e2a3b5dd5fd5fadb1f7a3731c",
+     "cut": false
+    },
+    {
+     "id": "7bG6SQBGZthPDG5QJL5Gf7",
+     "title": "In Summer",
+     "pop": 65,
+     "artists": "Josh Gad, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:7bG6SQBGZthPDG5QJL5Gf7",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "4C463MZrXGxq3t7A3wlGuV",
+     "title": "Reindeer(s) Are Better Than People",
+     "pop": 63,
+     "artists": "Jonathan Groff, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02a985e1e7c6b095da213eaa7c",
+     "uri": "spotify:track:4C463MZrXGxq3t7A3wlGuV",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "moana",
+   "title": "Moana",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b30f2e44ae6fa43305bd00bf",
+   "bar": 65.3,
+   "songs": [
+    {
+     "id": "6mb6lVLNrcUgLnEN8QnDJd",
+     "title": "How Far I'll Go",
+     "pop": 77,
+     "artists": "Auli'i Cravalho, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:6mb6lVLNrcUgLnEN8QnDJd",
+     "preview": "https://p.scdn.co/mp3-preview/c5788560e5db9112242d106ddae2f60b9af4b833",
+     "cut": false
+    },
+    {
+     "id": "6U4VqEHy4n5VeiH4pQPL24",
+     "title": "You're Welcome",
+     "pop": 77,
+     "artists": "Dwayne Johnson, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:6U4VqEHy4n5VeiH4pQPL24",
+     "preview": "https://p.scdn.co/mp3-preview/03a8bccdb06c7829d5cf565e6a6b4a1c59220a18",
+     "cut": false
+    },
+    {
+     "id": "2bwSCIuNtVrQPVddCi8sOW",
+     "title": "Where You Are",
+     "pop": 72,
+     "artists": "Christopher Jackson, Rachel House, Nicole Scherzinger, Auli'i Cravalho, Louise Bush, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:2bwSCIuNtVrQPVddCi8sOW",
+     "preview": "https://p.scdn.co/mp3-preview/498693d93a5dacc8123240e67ec233a99a3c25e0",
+     "cut": false
+    },
+    {
+     "id": "1IZwCzAmaFmmdJj0cmhaax",
+     "title": "Shiny",
+     "pop": 69,
+     "artists": "Jemaine Clement, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:1IZwCzAmaFmmdJj0cmhaax",
+     "preview": "https://p.scdn.co/mp3-preview/5b84547d30ef07910818d444d533ea1a8a384d3c",
+     "cut": false
+    },
+    {
+     "id": "6YH2r9NyEJTjlRmKOCvxgJ",
+     "title": "We Know the Way",
+     "pop": 68,
+     "artists": "Opetaia Foa'i, Lin-Manuel Miranda, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:6YH2r9NyEJTjlRmKOCvxgJ",
+     "preview": "https://p.scdn.co/mp3-preview/0366a423fc06778f0e96df686d059bbc6eabb1f0",
+     "cut": false
+    },
+    {
+     "id": "6uk7QQiWRDjPHSiSMZlez8",
+     "title": "I Am Moana (Song of the Ancestors)",
+     "pop": 66,
+     "artists": "Rachel House, Auli'i Cravalho, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:6uk7QQiWRDjPHSiSMZlez8",
+     "preview": "https://p.scdn.co/mp3-preview/82a9506c8757e4dcf1b26f6aa18a6688e0595e70",
+     "cut": false
+    },
+    {
+     "id": "2wCRJwiL1WSrW0Dwfco7Nj",
+     "title": "Know Who You Are",
+     "pop": 66,
+     "artists": "Auli'i Cravalho, Vai Mahina, Olivia Foa'i, Opetaia Foa'i, Matthew Ineleo, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:2wCRJwiL1WSrW0Dwfco7Nj",
+     "preview": "https://p.scdn.co/mp3-preview/8766087597ec2798e6d4b6e9b987fa797a385751",
+     "cut": false
+    },
+    {
+     "id": "3ZJnc1eGicPxRitBoC7eWZ",
+     "title": "An Innocent Warrior",
+     "pop": 65,
+     "artists": "Vai Mahina, Sulata Foai-Amiatu, Matthew Ineleo",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:3ZJnc1eGicPxRitBoC7eWZ",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "6FHUBs8P5qcjpj7C2QHdEq",
+     "title": "Tulou Tagaloa",
+     "pop": 64,
+     "artists": "Olivia Foa'i",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:6FHUBs8P5qcjpj7C2QHdEq",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "29GNq0bPjVrqpISQGwj8Yx",
+     "title": "Logo Te Pate",
+     "pop": 63,
+     "artists": "Olivia Foa'i, Opetaia Foa'i, Talaga Steve Sale",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02b30f2e44ae6fa43305bd00bf",
+     "uri": "spotify:track:29GNq0bPjVrqpISQGwj8Yx",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "coco",
+   "title": "Coco",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731f062b7159e8f230120512bf",
+   "bar": 58.7,
+   "songs": [
+    {
+     "id": "2cFGv8v5DcbJXHEdzouFne",
+     "title": "Remember Me",
+     "pop": 71,
+     "artists": "Gael Garcia Bernal, Gabriella Flores, Libertad García Fonzi",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021f062b7159e8f230120512bf",
+     "uri": "spotify:track:2cFGv8v5DcbJXHEdzouFne",
+     "preview": "https://p.scdn.co/mp3-preview/f7333c64f60b5d47d9914cae61bbde24cf7b5071",
+     "cut": false
+    },
+    {
+     "id": "0OFknyqxmSQ42SoKxWVTok",
+     "title": "Un Poco Loco",
+     "pop": 71,
+     "artists": "Anthony Gonzalez, Gael Garcia Bernal",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021f062b7159e8f230120512bf",
+     "uri": "spotify:track:0OFknyqxmSQ42SoKxWVTok",
+     "preview": "https://p.scdn.co/mp3-preview/4d3dcf9dcf2ea5ac37d0f1f58e2a2fce6040c612",
+     "cut": false
+    },
+    {
+     "id": "4J7SCXbz18duODAQYjtzI2",
+     "title": "Proud Corazón",
+     "pop": 64,
+     "artists": "Anthony Gonzalez",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021f062b7159e8f230120512bf",
+     "uri": "spotify:track:4J7SCXbz18duODAQYjtzI2",
+     "preview": "https://p.scdn.co/mp3-preview/f70770236769f1377b0dacdc3ae3a99d2cbcaa19",
+     "cut": false
+    },
+    {
+     "id": "5fBcRH4CnYTaFMQtM0JtSl",
+     "title": "La Llorona",
+     "pop": 62,
+     "artists": "Alanna Ubach, Antonio Sol",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021f062b7159e8f230120512bf",
+     "uri": "spotify:track:5fBcRH4CnYTaFMQtM0JtSl",
+     "preview": "https://p.scdn.co/mp3-preview/05cbd66ca991671082267a2a57c4a9f9fc55d431",
+     "cut": false
+    },
+    {
+     "id": "7FOS31xq9jv4cXWtp6Jnzw",
+     "title": "The World Es Mi Familia",
+     "pop": 57,
+     "artists": "Anthony Gonzalez, Antonio Sol",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021f062b7159e8f230120512bf",
+     "uri": "spotify:track:7FOS31xq9jv4cXWtp6Jnzw",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "5smmrZ4U2qSFIzeC5aRT4N",
+     "title": "Everyone Knows Juanita",
+     "pop": 52,
+     "artists": "Gael Garcia Bernal",
+     "picture": "https://i.scdn.co/image/ab67616d00001e021f062b7159e8f230120512bf",
+     "uri": "spotify:track:5smmrZ4U2qSFIzeC5aRT4N",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "frozen2",
+   "title": "Frozen II",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735929af1edd645142df679910",
+   "bar": 63.0,
+   "songs": [
+    {
+     "id": "3Z0oQ8r78OUaHvGPiDBR3W",
+     "title": "Into the Unknown",
+     "pop": 75,
+     "artists": "Idina Menzel, AURORA, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:3Z0oQ8r78OUaHvGPiDBR3W",
+     "preview": "https://p.scdn.co/mp3-preview/b3929723d27d79da358c20bcb1b1683fd6184b92",
+     "cut": false
+    },
+    {
+     "id": "50WeOnXhM1H7AZEeIDoWfZ",
+     "title": "Show Yourself",
+     "pop": 74,
+     "artists": "Idina Menzel, Evan Rachel Wood, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:50WeOnXhM1H7AZEeIDoWfZ",
+     "preview": "https://p.scdn.co/mp3-preview/e7cc35e7dc29c96189ad8f6f3c63ab5a226b4e3e",
+     "cut": false
+    },
+    {
+     "id": "61HVbcNeRACZpyvHrc3AnD",
+     "title": "All Is Found",
+     "pop": 70,
+     "artists": "Evan Rachel Wood, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:61HVbcNeRACZpyvHrc3AnD",
+     "preview": "https://p.scdn.co/mp3-preview/5c37ddb14dabda51e29f3f4d72fb265446f747d8",
+     "cut": false
+    },
+    {
+     "id": "4Xbotg4PCLJw9cDx2dtZLK",
+     "title": "Some Things Never Change",
+     "pop": 69,
+     "artists": "Kristen Bell, Idina Menzel, Josh Gad, Jonathan Groff, Cast of Frozen 2, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:4Xbotg4PCLJw9cDx2dtZLK",
+     "preview": "https://p.scdn.co/mp3-preview/4d1c47dd4818914a4966a9de054b0d871e02a88d",
+     "cut": false
+    },
+    {
+     "id": "7namdlOhbtsc8FvoSafOQt",
+     "title": "Lost in the Woods",
+     "pop": 67,
+     "artists": "Jonathan Groff, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:7namdlOhbtsc8FvoSafOQt",
+     "preview": "https://p.scdn.co/mp3-preview/7520b71d717a5132afd720c932fe12b9b137bb5e",
+     "cut": false
+    },
+    {
+     "id": "1Tt7zr1yDbKbT8L4jzSZ74",
+     "title": "When I Am Older",
+     "pop": 66,
+     "artists": "Josh Gad, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:1Tt7zr1yDbKbT8L4jzSZ74",
+     "preview": "https://p.scdn.co/mp3-preview/0a308a84ffa9d0940bf0ef4f7f36826c0f6e0dd7",
+     "cut": false
+    },
+    {
+     "id": "1gilgPrTkkZTp09Xf8zCmK",
+     "title": "The Next Right Thing",
+     "pop": 63,
+     "artists": "Kristen Bell, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e025929af1edd645142df679910",
+     "uri": "spotify:track:1gilgPrTkkZTp09Xf8zCmK",
+     "preview": "https://p.scdn.co/mp3-preview/b286efbeae8a2fcd4725bc002ee0a9807a2a564d",
+     "cut": false
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "encanto",
+   "title": "Encanto",
+   "year": 2021,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e1ac646ed6f25125e2a77229",
+   "bar": 61.0,
+   "songs": [
+    {
+     "id": "52xJxFP6TqMuO4Yt0eOkMz",
+     "title": "We Don't Talk About Bruno",
+     "pop": 73,
+     "artists": "Carolina Gaitán - La Gaita, Mauro Castillo, Adassa, Rhenzy Feliz, Diane Guerrero, Stephanie Beatriz, Encanto - Cast",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:52xJxFP6TqMuO4Yt0eOkMz",
+     "preview": "https://p.scdn.co/mp3-preview/fb8f8f2189444631e0b3d37dbb25baebb6830f25",
+     "cut": false
+    },
+    {
+     "id": "760jhRscwGbIIe1m1IIQpU",
+     "title": "Surface Pressure",
+     "pop": 70,
+     "artists": "Jessica Darrow",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:760jhRscwGbIIe1m1IIQpU",
+     "preview": "https://p.scdn.co/mp3-preview/9f3f2ce6a2d6f0758f59e9480afc8e24137796eb",
+     "cut": false
+    },
+    {
+     "id": "5rohUzwEoRsUvAA1Bf3DLo",
+     "title": "Dos Oruguitas",
+     "pop": 70,
+     "artists": "Sebastian Yatra",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:5rohUzwEoRsUvAA1Bf3DLo",
+     "preview": "https://p.scdn.co/mp3-preview/9c47b3f6dec6c5fef0550f81c756394f7f3347ad",
+     "cut": false
+    },
+    {
+     "id": "4b1yxSdlumA8N4fEk4UOZp",
+     "title": "The Family Madrigal",
+     "pop": 68,
+     "artists": "Stephanie Beatriz, Olga Merediz, Encanto - Cast",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:4b1yxSdlumA8N4fEk4UOZp",
+     "preview": "https://p.scdn.co/mp3-preview/6cb1047b3dec17df29737bb4f0adbb2473768c4f",
+     "cut": false
+    },
+    {
+     "id": "3oRW9ZGPRbLRMneQ5lwflt",
+     "title": "Waiting on a Miracle",
+     "pop": 68,
+     "artists": "Stephanie Beatriz",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:3oRW9ZGPRbLRMneQ5lwflt",
+     "preview": "https://p.scdn.co/mp3-preview/30a2f076a261c866e2f275001ce4d32e9a58f965",
+     "cut": false
+    },
+    {
+     "id": "3XoYqtiWHhsk59frZupImG",
+     "title": "What Else Can I Do?",
+     "pop": 68,
+     "artists": "Diane Guerrero, Stephanie Beatriz",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:3XoYqtiWHhsk59frZupImG",
+     "preview": "https://p.scdn.co/mp3-preview/db041ef1791618786cca610f96573edec38958ce",
+     "cut": false
+    },
+    {
+     "id": "4X25mFLehFnxa1TwtLKcE2",
+     "title": "All of You",
+     "pop": 62,
+     "artists": "Stephanie Beatriz, Olga Merediz, John Leguizamo, Adassa, Maluma, Encanto - Cast",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:4X25mFLehFnxa1TwtLKcE2",
+     "preview": "https://p.scdn.co/mp3-preview/d52e225194b1402046fdf1297ae562d386d5616b",
+     "cut": false
+    },
+    {
+     "id": "2Q5q1q01KOdHt5fM00WUJ8",
+     "title": "Colombia, Mi Encanto",
+     "pop": 61,
+     "artists": "Carlos Vives",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02e1ac646ed6f25125e2a77229",
+     "uri": "spotify:track:2Q5q1q01KOdHt5fM00WUJ8",
+     "preview": "https://p.scdn.co/mp3-preview/3d6194c6093daa8898e5431ce629a0d1a5b3a59c",
+     "cut": false
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "wish",
+   "title": "Wish",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273abdf39f82cd8304072358275",
+   "bar": 44.0,
+   "songs": [
+    {
+     "id": "1233MOKLpbc9qjNN31vpl4",
+     "title": "At All Costs",
+     "pop": 57,
+     "artists": "Chris Pine, Ariana DeBose, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02abdf39f82cd8304072358275",
+     "uri": "spotify:track:1233MOKLpbc9qjNN31vpl4",
+     "preview": "https://p.scdn.co/mp3-preview/93318fe793047c0ddc8b0f30ca222b04518cc21d",
+     "cut": false
+    },
+    {
+     "id": "5DJgVGikMm9NKyJO2wvDF6",
+     "title": "This Wish",
+     "pop": 54,
+     "artists": "Ariana DeBose, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02abdf39f82cd8304072358275",
+     "uri": "spotify:track:5DJgVGikMm9NKyJO2wvDF6",
+     "preview": "https://p.scdn.co/mp3-preview/c9e364d8750324720041707e29e200f344117e45",
+     "cut": false
+    },
+    {
+     "id": "7I1QMEyw5T3nddOBbvoT9u",
+     "title": "Knowing What I Know Now",
+     "pop": 51,
+     "artists": "Ariana DeBose, Angelique Cabral, Wish - Cast, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02abdf39f82cd8304072358275",
+     "uri": "spotify:track:7I1QMEyw5T3nddOBbvoT9u",
+     "preview": "https://p.scdn.co/mp3-preview/458c5e1bf21deff4c7577c7ee9066a1abf428cb8",
+     "cut": false
+    },
+    {
+     "id": "1XHc1VYAdV3iwLDpMbLNEy",
+     "title": "I'm a Star",
+     "pop": 48,
+     "artists": "Wish - Cast, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02abdf39f82cd8304072358275",
+     "uri": "spotify:track:1XHc1VYAdV3iwLDpMbLNEy",
+     "preview": "https://p.scdn.co/mp3-preview/e94ce28be6862f6c05c3430d820bd94684a1d89c",
+     "cut": false
+    },
+    {
+     "id": "1XfKDFNw1uIgkx8Lj8MBm7",
+     "title": "This Is the Thanks I Get?!",
+     "pop": 48,
+     "artists": "Chris Pine, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02abdf39f82cd8304072358275",
+     "uri": "spotify:track:1XfKDFNw1uIgkx8Lj8MBm7",
+     "preview": "https://p.scdn.co/mp3-preview/e3f8e03586ebc229a9ccbc2d81e8d271226b3643",
+     "cut": false
+    },
+    {
+     "id": "7LSeTkhwjJZFBnjvkTWfBg",
+     "title": "Welcome to Rosas",
+     "pop": 47,
+     "artists": "Ariana DeBose, Wish - Cast, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02abdf39f82cd8304072358275",
+     "uri": "spotify:track:7LSeTkhwjJZFBnjvkTWfBg",
+     "preview": "https://p.scdn.co/mp3-preview/5fb4d6341e4aca396e6632cefb0393b7c27fe1c8",
+     "cut": false
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "moana2",
+   "title": "Moana 2",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f26c36b8400046838c2a6ffd",
+   "bar": 53.0,
+   "songs": [
+    {
+     "id": "0CAHRA1Lzk6zq5Vfetyjxh",
+     "title": "Tulou Tagaloa (Sei e Va'ai Mai)",
+     "pop": 64,
+     "artists": "Olivia Foa'i, Te Vaka, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:0CAHRA1Lzk6zq5Vfetyjxh",
+     "preview": "https://p.scdn.co/mp3-preview/ad451695e39074118c5804dc866d9b6103701ac0",
+     "cut": false
+    },
+    {
+     "id": "28NuQOBWZGX9jG647T6vWV",
+     "title": "Beyond",
+     "pop": 63,
+     "artists": "Auli'i Cravalho, Disney, Rachel House",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:28NuQOBWZGX9jG647T6vWV",
+     "preview": "https://p.scdn.co/mp3-preview/d9af3a3ce27c1a59cdb1572b092bb0c0d4d6a1fc",
+     "cut": false
+    },
+    {
+     "id": "14B0uhjPvP2pJHm7HfbTAr",
+     "title": "Get Lost",
+     "pop": 62,
+     "artists": "Awhimai Fraser, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:14B0uhjPvP2pJHm7HfbTAr",
+     "preview": "https://p.scdn.co/mp3-preview/06c84ccc0bd52286431cece2e08acd9be11d3ae4",
+     "cut": false
+    },
+    {
+     "id": "09002VzEaxqBuwzdY2KQv2",
+     "title": "Can I Get a Chee Hoo?",
+     "pop": 62,
+     "artists": "Dwayne Johnson, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:09002VzEaxqBuwzdY2KQv2",
+     "preview": "https://p.scdn.co/mp3-preview/3ce7825120ae637c437e46bddce9fdbf11ec7fb1",
+     "cut": false
+    },
+    {
+     "id": "0dKpTh3oDHuBTwPlKiCxAF",
+     "title": "What Could Be Better Than This?",
+     "pop": 59,
+     "artists": "Auli'i Cravalho, Hualālai Chung, Rose Matafeo, David Fane, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:0dKpTh3oDHuBTwPlKiCxAF",
+     "preview": "https://p.scdn.co/mp3-preview/7d2af770f286e804777788211e63882de2a07408",
+     "cut": false
+    },
+    {
+     "id": "7rzMGJGXXkuw2IbyHqdZlp",
+     "title": "We're Back",
+     "pop": 58,
+     "artists": "Auli'i Cravalho, Villagers of Motunui, Te Vaka, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:7rzMGJGXXkuw2IbyHqdZlp",
+     "preview": "https://p.scdn.co/mp3-preview/7aea063fa78b8bb199afb33a08a9e1fb654fa1eb",
+     "cut": false
+    },
+    {
+     "id": "5J7JIb46k0JyU4L0cwOGAd",
+     "title": "Mana Vavau",
+     "pop": 53,
+     "artists": "Dwayne Johnson, Opetaia Foa'i, Rachel House, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:5J7JIb46k0JyU4L0cwOGAd",
+     "preview": "https://p.scdn.co/mp3-preview/bab39e1cfda62cfb867e587e8c0502cbcde948c4",
+     "cut": false
+    },
+    {
+     "id": "6DLEHIjRU54d8qvSgfDFTA",
+     "title": "Finding the Way",
+     "pop": 52,
+     "artists": "Olivia Foa'i, Te Vaka, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e02f26c36b8400046838c2a6ffd",
+     "uri": "spotify:track:6DLEHIjRU54d8qvSgfDFTA",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  },
+  {
+   "id": "mufasa",
+   "title": "Mufasa: The Lion King",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730de48a60318a6a59ae5cdb58",
+   "bar": 50.3,
+   "songs": [
+    {
+     "id": "6WQyAlZ8sYKvyvSwgX85TO",
+     "title": "I Always Wanted a Brother",
+     "pop": 64,
+     "artists": "Braelyn Rankins, Theo Somolu, Aaron Pierre, Kelvin Harrison Jr., Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e0290bd8716ae52264e1a94d135",
+     "uri": "spotify:track:6WQyAlZ8sYKvyvSwgX85TO",
+     "preview": "https://p.scdn.co/mp3-preview/1dcd6106410c36d60aa92e7de8bc8daddd1480c6",
+     "cut": false
+    },
+    {
+     "id": "2g8J25mESnMa9jseFrvDE1",
+     "title": "Bye Bye",
+     "pop": 60,
+     "artists": "Folake, Mads Mikkelsen, Joanna Jones, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020de48a60318a6a59ae5cdb58",
+     "uri": "spotify:track:2g8J25mESnMa9jseFrvDE1",
+     "preview": "https://p.scdn.co/mp3-preview/0f89193e908cbcc98951d8c41fd95ca8a553a52b",
+     "cut": false
+    },
+    {
+     "id": "2AdSN6utb6kfgmgas1g6az",
+     "title": "Tell Me It's You",
+     "pop": 57,
+     "artists": "Aaron Pierre, Tiffany Boone, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020de48a60318a6a59ae5cdb58",
+     "uri": "spotify:track:2AdSN6utb6kfgmgas1g6az",
+     "preview": "https://p.scdn.co/mp3-preview/3c6e17f7ca4501ea50106f5dd1a10233bfaa7d7a",
+     "cut": false
+    },
+    {
+     "id": "5uLAdSXU3riQKJFwfueTjK",
+     "title": "Milele",
+     "pop": 52,
+     "artists": "Anika Noni Rose, Keith David, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020de48a60318a6a59ae5cdb58",
+     "uri": "spotify:track:5uLAdSXU3riQKJFwfueTjK",
+     "preview": "https://p.scdn.co/mp3-preview/921f762061ad8181480ef1a21ebb03ca68931158",
+     "cut": false
+    },
+    {
+     "id": "1eUKfopIHUNr9aRX8gcYTj",
+     "title": "We Go Together",
+     "pop": 52,
+     "artists": "Aaron Pierre, Kelvin Harrison Jr., Tiffany Boone, Preston Nyman, Kagiso Lediga, Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020de48a60318a6a59ae5cdb58",
+     "uri": "spotify:track:1eUKfopIHUNr9aRX8gcYTj",
+     "preview": "https://p.scdn.co/mp3-preview/c7b36855f41fea8c23e898c1959c90bba6ba0533",
+     "cut": false
+    },
+    {
+     "id": "0YNFWmBH21hnEzyaWp60CN",
+     "title": "Brother Betrayed",
+     "pop": 49,
+     "artists": "Kelvin Harrison Jr., Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020de48a60318a6a59ae5cdb58",
+     "uri": "spotify:track:0YNFWmBH21hnEzyaWp60CN",
+     "preview": "",
+     "cut": true
+    },
+    {
+     "id": "0xWpUj2tN61XMdfezyi4o3",
+     "title": "Ngomso",
+     "pop": 46,
+     "artists": "Lebo M., Disney",
+     "picture": "https://i.scdn.co/image/ab67616d00001e020de48a60318a6a59ae5cdb58",
+     "uri": "spotify:track:0xWpUj2tN61XMdfezyi4o3",
+     "preview": "",
+     "cut": true
+    }
+   ],
+   "unavailable": []
+  }
+ ]
+}

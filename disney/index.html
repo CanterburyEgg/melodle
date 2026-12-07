@@ -544,6 +544,17 @@ h1.home { cursor: pointer; }
 	function loadState() {
 		let saved = null;
 		try { saved = JSON.parse(localStorage.getItem(storeKey()) || "null"); } catch (e) {}
+		// a song swapped to a different recording keeps its old id in "was": translate saved progress
+		const alias = {};
+		DATA.movies.forEach((m) => m.songs.forEach((x) => (x.was || []).forEach((old) => { alias[old] = x.id; })));
+		if (saved && Object.keys(alias).length) {
+			const fix = (id) => alias[id] || id;
+			saved.sig = saved.sig.split(",").map(fix).join(",");
+			(saved.duels || []).forEach((d) => { d.a = fix(d.a); d.b = fix(d.b); d.w = fix(d.w); });
+			const sl = saved.shortlist;
+			if (sl) { sl.order = sl.order.map(fix); sl.keep = sl.keep.map(fix); if (sl.fresh) sl.fresh = sl.fresh.map(fix); }
+			if (saved.sig === poolSig()) { try { localStorage.setItem(storeKey(), JSON.stringify(saved)); } catch (e) {} }
+		}
 		if (saved && F.modes[saved.mode] && saved.sig !== poolSig() && fmt === "songs") {
 			const old = saved.sig.split(",");
 			const oldSet = new Set(old);

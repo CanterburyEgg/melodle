@@ -46,7 +46,19 @@ def is_medley(m, title):
     return "/" in base and "/" not in title
 
 
-def pick_rep(s):
+# Force a specific recording where the most-streamed one isn't the version people picture.
+# Old ids are kept in "was" so saved progress in the browser carries over.
+REP_OVERRIDE = {
+    ("coco", "Remember Me"): ("4ljlAxfaEjO4Q4g9FMtVj4", ["2cFGv8v5DcbJXHEdzouFne"]),   # Ernesto de la Cruz, not the Lullaby
+}
+
+
+def pick_rep(s, mid=None):
+    ov = REP_OVERRIDE.get((mid, s["title"]))
+    if ov:
+        hit = next((m for m in s["matches"] if m["id"] == ov[0]), None)
+        if hit:
+            return hit
     ms = s["matches"]
     return sorted(ms, key=lambda m: (is_medley(m, s["title"]), m["popish"], not m["soundtrack"], -m["pop"]))[0]
 
@@ -109,13 +121,15 @@ for mid, m in sorted(raw.items(), key=lambda kv: kv[1]["year"]):
     bar = max(ref - D, FLOOR)
     out = []
     for s in songs:
-        rep = pick_rep(s)
+        rep = pick_rep(s, mid)
+        ov = REP_OVERRIDE.get((mid, s["title"]))
         keep = s["pop"] >= bar and not songs_only
         song_mode = songs_only or (mid, s["title"]) in SONG_MODE_EXTRA
         out.append({
             "id": rep["id"], "title": s["title"], "pop": s["pop"], "artists": rep["artists"],
             "picture": rep["picture"], "uri": f"spotify:track:{rep['id']}", "preview": PREVIEWS.get(rep["id"], ""), "cut": not keep,
             **({"songMode": True} if song_mode and not keep else {}),
+            **({"was": ov[1]} if ov and rep["id"] == ov[0] else {}),
         })
         if song_mode and not keep:
             extra_lines.append((f"https://open.spotify.com/track/{rep['id']}", f"{m['title']:34} | {s['pop']:3d} | {s['title'][:40]:40} -> {rep['name'][:50]} | {rep['artists'][:40]} | {rep['album'][:40]}  [songs-only]"))

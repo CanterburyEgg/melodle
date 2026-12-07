@@ -114,7 +114,7 @@ Moana                              |  69 | Shiny                                
 Moana                              |  68 | We Know the Way                          -> We Know The Way | Opetaia Foa'i, Lin-Manuel Miranda, Disne | Moana (Original Motion Picture Soundtrac
 Moana                              |  66 | I Am Moana (Song of the Ancestors)       -> I Am Moana (Song of the Ancestors) | Rachel House, Auli'i Cravalho, Disney | Moana (Original Motion Picture Soundtrac
 Moana                              |  66 | Know Who You Are                         -> Know Who You Are | Auli'i Cravalho, Vai Mahina, Olivia Foa' | Moana (Original Motion Picture Soundtrac
-Coco                               |  71 | Remember Me                              -> Remember Me (Lullaby) | Gael Garcia Bernal, Gabriella Flores, Li | Coco (Original Motion Picture Soundtrack
+Coco                               |  71 | Remember Me                              -> Remember Me (Ernesto de la Cruz) | Benjamin Bratt | Coco (Original Motion Picture Soundtrack
 Coco                               |  71 | Un Poco Loco                             -> Un Poco Loco | Anthony Gonzalez, Gael Garcia Bernal | Coco (Original Motion Picture Soundtrack
 Coco                               |  64 | Proud Corazón                            -> Proud Corazón | Anthony Gonzalez | Coco (Original Motion Picture Soundtrack
 Coco                               |  62 | La Llorona                               -> La Llorona | Alanna Ubach, Antonio Sol | Coco (Original Motion Picture Soundtrack
